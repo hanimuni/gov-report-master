@@ -39,6 +39,14 @@ class GovStandardCheck(unittest.TestCase):
         warn = [x["rule"] for x in res if x["result"] == "WARN"]
         self.assertTrue(any(r.startswith("M2") for r in warn), warn)  # 기호 뒤 탭
 
+    def test_no_switch_margin_is_hwpunit(self):
+        # kordoc 은 문단 여백을 한 벌(hp:switch 없음)로 쓰고, 한/글은 그 값을 pt×100 으로 읽는다
+        # (2026-12-11 한/글 재저장 확인: -2205 → case -2205 / default -4410 = 22.05pt)
+        _, paras = cs.measure(TRIAL)
+        circ = [p for p in paras if p["cls"] == "○" and p.get("tbl_depth", 0) == 0]
+        self.assertEqual(circ[0]["indent"], -22.1)
+        self.assertEqual(circ[0]["left"], 7.5)
+
     @unittest.skipUnless(BEST.exists(), "부처 원본 보고서가 로컬에 없음(git 제외 자료)")
     def test_real_best_report_passes(self):
         res = cs.check(BEST)

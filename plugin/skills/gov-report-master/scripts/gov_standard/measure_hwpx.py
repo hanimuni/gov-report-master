@@ -131,18 +131,19 @@ class Header:
         }
 
     def _para(self, p):
-        node = p
+        node, div = p, 100
         sw = p.find(q("hp:switch"))
         if sw is not None and sw.find(q("hp:default")) is not None:
-            node = sw.find(q("hp:default"))
+            node, div = sw.find(q("hp:default")), 200
         m = node.find(q("hh:margin"))
         ls = node.find(q("hh:lineSpacing"))
         al = p.find(q("hh:align"))
 
         def val(tag):
             e = m.find(q("hc:" + tag)) if m is not None else None
-            # 문단 여백은 화면 pt 의 2배로 저장된다(겸직 기준서 □ 내어쓰기 26pt = 저장값 -5200 으로 확인)
-            return round(int(e.get("value")) / 200, 1) if e is not None else 0.0
+            # 한/글 저장본(hp:switch)의 default 는 화면 pt×200(겸직 기준서 □ 26pt = -5200 확인).
+            # switch 없는 한 벌(kordoc 생성본)은 한/글이 pt×100 으로 읽는다(재저장으로 확인).
+            return round(int(e.get("value")) / div, 1) if e is not None else 0.0
 
         return {
             "align": al.get("horizontal") if al is not None else None,

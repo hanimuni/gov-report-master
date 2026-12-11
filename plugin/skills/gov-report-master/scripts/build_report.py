@@ -8,6 +8,8 @@ build_report.py — Phase 7 오케스트레이터 (원고 → HWPX → 검증 �
                        (--force 로만 강행. 깨진 원고를 조판해봐야 반려된다)
   2) to_kordoc_md.py   우리 마커 표기 → kordoc 입력 계약 (이중 마커·내어쓰기 파손 방지)
   3) kordoc generate   프로파일의 preset·options 로 HWPX 생성
+     std_fix.py        생성 직후 정부 보고서 표준(references/17)으로 보정 (--no-std-fix 로 끔, 08·09 유형 제외,
+                       실패하면 생성본을 그대로 두고 MAJOR 결함 STD 로 기록)
   4) kordoc validate   Q14 구조 무결성
   5) density_guard.py  Q10~Q13 · Q16 밀도·쪽수·붙임
   6) 텍스트 리포트     references/06 §9 — **SVG 프리뷰는 만들지 않는다**
@@ -51,6 +53,7 @@ KORDOC = [NPX, "-y", "kordoc@^4"]
 # 값을 받는 kordoc 플래그 — 프로파일에 이름만 적혀 있고 값은 실행 시 들어온다
 VALUE_FLAGS = {"--org": "org", "--approval": "approval"}
 FAIL_SEV = {"CRITICAL", "MAJOR"}
+NO_STD_FIX_TYPES = {"08", "09"}  # 보도자료·말씀자료: 개조식 보고서 표준(references/17) 대상 아님
 
 
 def load_json(p: Path) -> dict:
@@ -119,6 +122,12 @@ def build_once(md: Path, out: Path, prof: dict, args: argparse.Namespace,
     cmd += kordoc_options(prof, args, drop_cover)
     p = run(cmd)
     ok = p.returncode == 0 and out.exists()
+    # 생성 직후 표준 보정(references/17 8절). 보도자료(08)·말씀자료(09)는 개조식 보고서 표준 밖이라 두지 않는다.
+    # 보정이 실패해도 생성본은 그대로 남는다(std_fix 는 다 고친 뒤에만 덮어쓴다) — main 이 결함으로 기록한다
+    if ok and not args.no_std_fix and args.type_id not in NO_STD_FIX_TYPES:
+        f = run([sys.executable, str(HERE / "std_fix.py"), str(out)])
+        tail = (f.stdout if f.returncode == 0 else "[std_fix 실패] " + (f.stderr or f.stdout)).strip()
+        return ok, tail[-600:], cmd
     return ok, (p.stderr or p.stdout)[-600:], cmd
 
 
@@ -137,6 +146,7 @@ def main() -> int:
     ap.add_argument("--workdir", help="중간 산출 디렉터리 (기본 <원고>/.gov-report)")
     ap.add_argument("--force", action="store_true", help="원고 게이트 FAIL 이어도 빌드")
     ap.add_argument("--skip-draft-guard", action="store_true")
+    ap.add_argument("--no-std-fix", action="store_true", help="생성 뒤 표준 보정(std_fix.py)을 하지 않음")
     ap.add_argument("--json-only", action="store_true")
     args = ap.parse_args()
 
@@ -199,6 +209,11 @@ def main() -> int:
         step("kordoc generate", ok, " ".join(cmd[3:]))
         if not ok:
             raise RuntimeError("HWPX 생성 실패: " + log[-300:])
+        step("std_fix", not log.startswith("[std_fix 실패]"), log if log.startswith("[std_fix") else "건너뜀")
+        if log.startswith("[std_fix 실패]"):
+            findings.append({"id": "STD", "severity": "MAJOR", "phase_to_retry": "Phase 7",
+                             "location": out.name, "message": "표준 보정 실패 — kordoc 생성본 그대로",
+                             "fix_hint": log[-200:]})
 
         # ── 4) 구조 검증 (Q14) ──────────────────────────────────────────
         v = run(KORDOC + ["validate", str(out)])
