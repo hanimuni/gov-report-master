@@ -1,6 +1,6 @@
-# 정부 보고서 마스터 (Gov Report Master) v1.4.0
+# 정부 보고서 마스터 (Gov Report Master) v1.6.0
 
-대한민국 공무원·공공기관 실무자가 장·차관, 실·국장에게 올리는 정부 보고서를 **'고수의 보고법' 4단계(기획 → 쓰기 → 편집 → 전달)** 로 작성하고, **한글(.hwpx) 파일까지 직접 산출**하는 플러그인입니다. **클로드 코드와 코덱스(Codex CLI) 양쪽에 설치**됩니다.
+대한민국 공무원·공공기관 실무자가 장·차관, 실·국장에게 올리는 정부 보고서를 기획부터 본문·검수까지 함께 쓰고, **한글(.hwpx) 파일까지 직접 산출**하는 플러그인입니다. 산출한 한글 파일은 **2026년 중앙부처 보고서 실측 표준**에 맞게 자동 보정합니다. **클로드 코드와 코덱스(Codex CLI) 양쪽에 설치**됩니다.
 
 ![보고서 한 편이 나오기까지 — 유형 확정부터 한글 파일 산출까지 일곱 단계](docs/workflow.svg)
 
@@ -119,7 +119,9 @@ codex plugin add gov-report-master@gov-report
 
 ### 6. 한글 파일을 받은 뒤
 
-조판은 기계가 끝까지 보장하지 못합니다. 한글에서 열어 아래를 확인하세요.
+한글 파일은 만들어지자마자 정부 보고서 표준으로 자동 보정됩니다. 보정 항목은 쪽 여백, □·ㅇ·-·*·※의 글꼴·크기·줄간격·내어쓰기, 기호 앞뒤 공백, 자리별 빈 줄, 장 제목 띠, 요약 상자 점선, 표 배치입니다. 보도자료(⑧)·말씀자료(⑨)는 보정하지 않습니다. 보정이 실패하면 생성본을 그대로 두고 결함으로 알려 줍니다.
+
+그래도 조판은 기계가 끝까지 보장하지 못합니다. 한글에서 열어 아래를 확인하세요.
 
 1. **쪽 넘김** — 소제목이 쪽 맨 아래에 혼자 남지 않았는가
 2. **표 걸침** — 표 머리와 첫 행이 다른 쪽으로 갈리지 않았는가
@@ -145,12 +147,14 @@ codex plugin add gov-report-master@gov-report
 
 ## 무엇이 달라졌나 (v0.4 → 지금)
 
-v0.4까지는 **좋은 원고를 쓰는 스킬**이었습니다. HWPX 산출은 "존재하지 않는 외부 스킬에 넘긴다"는 문서 지침뿐이었고, 자동 검증은 0개였습니다. v1.0이 그 두 구멍을 메웠고, 이후 내용 밀도와 조판까지 검사 범위가 늘었습니다.
+v0.4까지는 **좋은 원고를 쓰는 스킬**이었습니다. HWPX 산출은 "존재하지 않는 외부 스킬에 넘긴다"는 문서 지침뿐이었고, 자동 검증은 0개였습니다. v1.0이 그 두 구멍을 메웠고, 이후 내용 밀도와 조판까지 검사 범위가 늘었습니다. v1.5는 실제 중앙부처 보고서를 재서 편집 표준을 세웠고, v1.6은 산출 파일을 그 표준대로 고치는 보정기를 붙였습니다.
 
-| | v0.4 | 지금 (v1.4) |
+| | v0.4 | 지금 (v1.6) |
 |---|---|---|
-| HWPX 산출 | 문서 지침만 (동작 안 함) | **kordoc 엔진 장착 · 한 줄로 생성·검증·밀도 대조** |
-| 검증 | 사람이 읽는 체크리스트 | **정량 28개 · 정성 13개 · 게이트 스크립트 6종** |
+| HWPX 산출 | 문서 지침만 (동작 안 함) | **kordoc 엔진 장착 · 한 줄로 생성·표준 보정·검증·밀도 대조** |
+| 검증 | 사람이 읽는 체크리스트 | **정량 28개 · 정성 13개 · 편집 품질 T1~T10 · 표준 대조 검사** |
+| 편집 기준 | 없음 | **2026년 중앙부처 HWPX 64건·23개 기관 실측 표준**(`references/17-gov-standard.md`) |
+| 서식 보정 | 없음 | **생성 직후 자동 보정**(`std_fix.py`) — 여백·위계 서식·내어쓰기·장 띠·빈 줄 |
 | 서식 첨부 | 참고만 | **칸 구조를 해부해 기획을 앞에서 구속**(간트 4행 → 과제 4개) |
 | 근거 | 없음 | **1주장 2출처 · 출처 ID가 검증 요약표로 이어짐** |
 | 미흡할 때 | 사용자가 알아서 | **결함을 원인 단계로 역매핑해 그 단계만 재수행** |
@@ -189,20 +193,28 @@ gov-report-master/                저장소 루트 = 마켓플레이스 루트
       │  ├─ 07-form-fidelity.md   형식 3층 · binding hard/soft · 계열 · 지면 지문
       │  ├─ 08-source-research.md 조사 강도 · 출처 등급 · 1주장 2출처
       │  ├─ 09-evaluation.md      정량 28 · 정성 13 · 유형별 룰 매트릭스 · 반려 역매핑
+      │  ├─ 10~14                 글자 서식 · 실측 패턴 · 유형별 문서 매트릭스 · 쓰기 작업 · 내용 밀도
       │  ├─ 15-administrative-terminology.md  행정용어 — 비유·구어·고유어 동사 금지(Q27)
-      │  └─ 16-revision-mode.md   기존 보고서 보완 — 덮어쓰기 금지 · 개정 대상 배지 · 신구조문 대비표
+      │  ├─ 16-revision-mode.md   기존 보고서 보완 — 덮어쓰기 금지 · 개정 대상 배지 · 신구조문 대비표
+      │  └─ 17-gov-standard.md    정부 보고서 편집·문체 표준(2026 중앙부처 실측) — 편집 수치 정본
       ├─ templates/01~10-*.md     유형별 질문세트·뼈대·깨포 + 산출 계약 1줄
       ├─ checklists/              유형별 최종 자가 점검
       ├─ profiles/
       │  ├─ 01~10-*.profile.json  계열 3종 · gate_direction · layout_signature · kordoc 인자
+      │  ├─ standard/             표준 판정 기준 5종(page · typography · layout · lexicon · structure)
+      │  ├─ typography.json       편집 품질 검사 기준
       │  ├─ marker-aliases.json   PDF 마커 정규화 사전
       │  └─ lint-overrides.json   kordoc 룰별 심각도 재정의
-      ├─ scripts/                 normalize · analyze_form · draft_guard ·
-      │                           to_kordoc_md · density_guard · evaluate · build_report
-      ├─ evals/                   baseline.json(캘리브레이션) · evals.json(회귀 21건)
+      ├─ scripts/                 normalize · analyze_form · draft_guard · to_kordoc_md ·
+      │  │                        density_guard · evaluate · build_report · style_guard ·
+      │  │                        check_standard · std_fix · extract_profile · build_corpus
+      │  └─ gov_standard/         표준 실측·집계 재생성 스크립트
+      ├─ evals/                   baseline.json(캘리브레이션) · evals.json(회귀 21건) ·
+      │                           test_*.py(단위 테스트) · fixtures/
       └─ assets/
          ├─ samples/              실제 부처 보고서 18건 샘플카드 + INDEX
-         ├─ corpus/               대표 원문 3건(기획·상황·결과) 정규화본
+         ├─ corpus/               원문 정규화본 자리 (원문은 로컬 전용, 저장소에는 README만)
+         ├─ reference-reports/    표준 실측에 쓴 부처 보고서 원본 자리 (로컬 전용, 저장소에는 README만)
          └─ external/             외부 참조(MIT 2건) + ATTRIBUTION
 ```
 
@@ -226,9 +238,12 @@ python scripts/evaluate.py --draft 원고.md --profile profiles/01-policy-review
        --auditor .gov-report/06-qa-auditor.json --qa .gov-report/06-qa.json
 python scripts/build_report.py 제출용.md --type 01 -o out/보고서.hwpx \
        --org 행정안전부 --approval 담당,팀장,과장 --target-pages 5-7
+python scripts/std_fix.py 보고서.hwpx -o 보고서_보정.hwpx     # build_report 가 자동 실행(--no-std-fix 로 끔)
+python scripts/style_guard.py 보고서_보정.hwpx
+python scripts/check_standard.py 보고서_보정.hwpx
 ```
 
-모든 스크립트가 같은 계약을 따릅니다 — `exit 0=PASS · 1=FAIL · 2=경고 · 3=오류`, stdout은 JSON, stderr는 사람이 읽을 리포트(`--json-only` 로 억제).
+게이트 스크립트는 같은 계약을 따릅니다 — `exit 0=PASS · 1=FAIL · 2=경고 · 3=오류`, stdout은 JSON, stderr는 사람이 읽을 리포트(`--json-only` 로 억제). `check_standard.py` 는 `0=FAIL 없음 · 1=FAIL 있음` 만 씁니다.
 
 > **경로 주의**: Windows에서 POSIX 절대경로(`/c/...`·`/d/...`)를 주면 Python이 읽지 못합니다. 항상 Windows 형식으로 주고 인용부호를 붙이세요.
 >
@@ -238,6 +253,7 @@ python scripts/build_report.py 제출용.md --type 01 -o out/보고서.hwpx \
 
 ```bash
 python plugin/skills/gov-report-master/evals/run_evals.py
+cd plugin/skills/gov-report-master && python -m unittest discover -s evals -p "test_*.py"
 ```
 
 일부 케이스는 저장소에 담지 않은 골든 원고를 읽으므로, 그 파일이 없는 환경에서는 해당 케이스가 실패로 나옵니다.
