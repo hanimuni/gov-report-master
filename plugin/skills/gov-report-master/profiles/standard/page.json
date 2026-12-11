@@ -1,0 +1,380 @@
+{
+ "schema_version": "2.0",
+ "_generated": "scripts/aggregate.py",
+ "_date": "2026-12-11",
+ "_source": "2026년 게시 중앙부처 HWPX 64건(중복 제외)·한/글 PDF 48건 실측 + 겸직 기준보고서",
+ "_rule": "기관 단위 집계. principle=분모 기관 과반 값(split=true면 겸직 기준보고서 값), allowed=기관 80% 범위, avoid=기관 10% 미만",
+ "paper": "A4",
+ "orientation": "portrait",
+ "margin_mm": {
+  "top_mm": {
+   "principle": 10.0,
+   "n": 13,
+   "N": 23,
+   "split": false,
+   "allowed": [
+    10.0,
+    15.0
+   ],
+   "avoid": [
+    11.0,
+    5.0,
+    12.0
+   ],
+   "dist": [
+    [
+     10.0,
+     13
+    ],
+    [
+     15.0,
+     7
+    ],
+    [
+     11.0,
+     1
+    ],
+    [
+     5.0,
+     1
+    ],
+    [
+     12.0,
+     1
+    ]
+   ]
+  },
+  "bottom_mm": {
+   "principle": 10.0,
+   "n": 8,
+   "N": 23,
+   "split": true,
+   "allowed": [
+    5.0,
+    15.0
+   ],
+   "avoid": [
+    7.0
+   ],
+   "dist": [
+    [
+     10.0,
+     8
+    ],
+    [
+     15.0,
+     7
+    ],
+    [
+     5.0,
+     7
+    ],
+    [
+     7.0,
+     1
+    ]
+   ]
+  },
+  "left_mm": {
+   "principle": 20.0,
+   "n": 19,
+   "N": 23,
+   "split": false,
+   "allowed": [
+    20.0,
+    25.0
+   ],
+   "avoid": [],
+   "dist": [
+    [
+     20.0,
+     19
+    ],
+    [
+     25.0,
+     4
+    ]
+   ]
+  },
+  "right_mm": {
+   "principle": 20.0,
+   "n": 19,
+   "N": 23,
+   "split": false,
+   "allowed": [
+    20.0,
+    25.0
+   ],
+   "avoid": [],
+   "dist": [
+    [
+     20.0,
+     19
+    ],
+    [
+     25.0,
+     4
+    ]
+   ]
+  },
+  "header_mm": {
+   "principle": 10.0,
+   "n": 19,
+   "N": 23,
+   "split": false,
+   "allowed": [
+    10.0,
+    11.0
+   ],
+   "avoid": [
+    15.0,
+    5.0
+   ],
+   "dist": [
+    [
+     10.0,
+     19
+    ],
+    [
+     15.0,
+     2
+    ],
+    [
+     11.0,
+     1
+    ],
+    [
+     5.0,
+     1
+    ]
+   ]
+  },
+  "footer_mm": {
+   "principle": 10.0,
+   "n": 21,
+   "N": 23,
+   "split": false,
+   "allowed": [
+    10.0,
+    10.0
+   ],
+   "avoid": [
+    0.0,
+    12.0
+   ],
+   "dist": [
+    [
+     10.0,
+     21
+    ],
+    [
+     0.0,
+     1
+    ],
+    [
+     12.0,
+     1
+    ]
+   ]
+  }
+ },
+ "page_number": {
+  "principle": "BOTTOM_CENTER|DIGIT|-",
+  "n": 20,
+  "N": 23,
+  "split": false,
+  "allowed": [
+   "BOTTOM_CENTER|DIGIT|-"
+  ],
+  "avoid": [
+   "||",
+   "BOTTOM_CENTER|ROMAN_SMALL|-"
+  ],
+  "dist": [
+   [
+    "BOTTOM_CENTER|DIGIT|-",
+    20
+   ],
+   [
+    "||",
+    2
+   ],
+   [
+    "BOTTOM_CENTER|ROMAN_SMALL|-",
+    1
+   ]
+  ]
+ },
+ "header_text": {
+  "principle": "없음",
+  "n": 23,
+  "N": 23,
+  "split": false,
+  "allowed": [
+   "없음"
+  ],
+  "avoid": [],
+  "dist": [
+   [
+    "없음",
+    23
+   ]
+  ]
+ },
+ "pdf_text_area_mm": {
+  "text_top_mm": {
+   "principle": null,
+   "n": 10,
+   "N": 28,
+   "split": true,
+   "allowed": [
+    20,
+    28
+   ],
+   "avoid": [
+    24,
+    29,
+    12,
+    18,
+    27
+   ],
+   "dist": [
+    [
+     22,
+     10
+    ],
+    [
+     21,
+     4
+    ],
+    [
+     26,
+     4
+    ],
+    [
+     28,
+     3
+    ],
+    [
+     27,
+     2
+    ],
+    [
+     24,
+     1
+    ]
+   ]
+  },
+  "text_bottom_mm": {
+   "principle": null,
+   "n": 4,
+   "N": 28,
+   "split": true,
+   "allowed": [
+    16,
+    29
+   ],
+   "avoid": [
+    27,
+    20,
+    26,
+    18,
+    28,
+    21,
+    23,
+    10
+   ],
+   "dist": [
+    [
+     24,
+     4
+    ],
+    [
+     16,
+     3
+    ],
+    [
+     29,
+     3
+    ],
+    [
+     22,
+     3
+    ],
+    [
+     27,
+     2
+    ],
+    [
+     20,
+     2
+    ]
+   ]
+  },
+  "text_left_mm": {
+   "principle": 20,
+   "n": 26,
+   "N": 28,
+   "split": false,
+   "allowed": [
+    20,
+    20
+   ],
+   "avoid": [
+    25,
+    22
+   ],
+   "dist": [
+    [
+     20,
+     26
+    ],
+    [
+     25,
+     1
+    ],
+    [
+     22,
+     1
+    ]
+   ]
+  },
+  "text_right_mm": {
+   "principle": 18,
+   "n": 18,
+   "N": 28,
+   "split": false,
+   "allowed": [
+    18,
+    20
+   ],
+   "avoid": [
+    22,
+    17,
+    19
+   ],
+   "dist": [
+    [
+     18,
+     18
+    ],
+    [
+     20,
+     5
+    ],
+    [
+     22,
+     2
+    ],
+    [
+     17,
+     2
+    ],
+    [
+     19,
+     1
+    ]
+   ]
+  }
+ }
+}

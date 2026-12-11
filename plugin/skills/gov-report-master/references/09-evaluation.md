@@ -82,15 +82,16 @@ FAIL                CRITICAL ≥1  또는  MAJOR ≥1  또는  정성 필수 항
 
 Q1~Q28이 **무엇을 썼나**를 본다면 T1~T10은 **어떻게 앉혔나**를 본다. 글자 크기·줄간격·
 내어쓰기·볼드는 마크다운에 없는 값이라 **산출 HWPX를 직접 열어야** 잰다.
-기준은 기재부·인사혁신처·농식품부 업무보고 3건 실측(`10-typography.md`).
+기준은 2026년 중앙부처 HWPX 64건·23개 기관 실측 표준(`17-gov-standard.md`, 값은 `profiles/typography.json`·`profiles/standard/`).
+띠·상자·기호 앞뒤 공백·빈 줄 크기·개체 배치·문체는 `scripts/check_standard.py`(FAIL/WARN)로 따로 잰다.
 
 | # | 지표 | 임계 | 도구 | 위반 |
 |---|---|---|---|---|
 | T1 | 위계별 글자 크기가 표준표와 일치 | 위계당 ±1p | `style_guard` | MAJOR |
 | T2 | 인접 위계 크기 역전 | 0건 | `style_guard` | **CRITICAL** |
-| T3 | 본문 줄간격 | 160% ±10 을 벗어난 본문 문단 ≤ 25% | `style_guard` | MAJOR |
+| T3 | 본문 줄간격 | 155% ±10 을 벗어난 본문 문단 ≤ 25% | `style_guard` | MAJOR |
 | T4 | 마커 문단의 내어쓰기 | ≥ 90% | `style_guard` | MAJOR |
-| T5 | 본문=명조 / 제목·항목=고딕 | 0건 위반 | `style_guard` | MINOR |
+| T5 | □·본문=명조 / 장·중제목·각주·표=고딕 | 0건 위반 | `style_guard` | MINOR |
 | T6 | 본문 볼드 비율 | **30~70%** | `style_guard` | MINOR |
 | T7 | 문서 전체 글자 크기 종수 | ≤ 7종 | `style_guard` | MINOR |
 | T8 | 좌·우 여백 20mm · 표 글자 < 본문 | 일치 | `style_guard` | MINOR |

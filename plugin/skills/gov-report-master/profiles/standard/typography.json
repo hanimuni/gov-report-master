@@ -1,0 +1,4566 @@
+{
+ "schema_version": "2.0",
+ "_generated": "scripts/aggregate.py",
+ "_date": "2026-12-11",
+ "_source": "2026년 게시 중앙부처 HWPX 64건(중복 제외)·한/글 PDF 48건 실측 + 겸직 기준보고서",
+ "_rule": "기관 단위 집계. principle=분모 기관 과반 값(split=true면 겸직 기준보고서 값), allowed=기관 80% 범위, avoid=기관 10% 미만",
+ "units": {
+  "size": "pt",
+  "ratio": "% 장평",
+  "spacing": "% 자간",
+  "ls": "% 줄간격",
+  "indent/left/prev/next": "pt (indent 음수=내어쓰기)"
+ },
+ "levels": [
+  {
+   "id": "L1",
+   "role": "장 제목",
+   "zone": "*",
+   "marker_class": "장",
+   "family": "gothic",
+   "font": {
+    "principle": "HY헤드라인M",
+    "n": 21,
+    "N": 22,
+    "split": false,
+    "allowed": [
+     "HY헤드라인M"
+    ],
+    "avoid": [
+     "G마켓 산스 TTF Bold"
+    ],
+    "dist": [
+     [
+      "HY헤드라인M",
+      21
+     ],
+     [
+      "G마켓 산스 TTF Bold",
+      1
+     ]
+    ]
+   },
+   "size": {
+    "principle": 17.0,
+    "n": 6,
+    "N": 22,
+    "split": true,
+    "allowed": [
+     16.0,
+     20.0
+    ],
+    "avoid": [
+     19.0,
+     15.0,
+     22.0,
+     21.0
+    ],
+    "dist": [
+     [
+      16.0,
+      6
+     ],
+     [
+      18.0,
+      5
+     ],
+     [
+      17.0,
+      5
+     ],
+     [
+      19.0,
+      2
+     ],
+     [
+      15.0,
+      1
+     ],
+     [
+      22.0,
+      1
+     ]
+    ],
+    "para_allowed": [
+     16.0,
+     20.0
+    ],
+    "para_n": 464
+   },
+   "ratio": {
+    "principle": 100,
+    "n": 20,
+    "N": 22,
+    "split": false,
+    "allowed": [
+     100,
+     100
+    ],
+    "avoid": [
+     96
+    ],
+    "dist": [
+     [
+      100,
+      20
+     ],
+     [
+      96,
+      2
+     ]
+    ],
+    "para_allowed": [
+     100,
+     100
+    ],
+    "para_n": 464
+   },
+   "spacing": {
+    "principle": 0,
+    "n": 21,
+    "N": 22,
+    "split": false,
+    "allowed": [
+     0,
+     0
+    ],
+    "avoid": [
+     -6
+    ],
+    "dist": [
+     [
+      0,
+      21
+     ],
+     [
+      -6,
+      1
+     ]
+    ],
+    "para_allowed": [
+     0,
+     0
+    ],
+    "para_n": 464,
+    "para_negative_share": 0.06
+   },
+   "ls": {
+    "principle": 190,
+    "basis": "기관 중앙값",
+    "N": 22,
+    "allowed": [
+     160,
+     300
+    ],
+    "dist": [
+     [
+      160,
+      6
+     ],
+     [
+      190,
+      2
+     ],
+     [
+      150,
+      1
+     ],
+     [
+      375,
+      1
+     ],
+     [
+      240,
+      1
+     ],
+     [
+      350,
+      1
+     ]
+    ],
+    "para_allowed": [
+     140,
+     280
+    ],
+    "para_n": 464
+   },
+   "bold": {
+    "principle": false,
+    "n": 21,
+    "N": 22,
+    "split": false,
+    "allowed": [
+     false
+    ],
+    "avoid": [
+     true
+    ],
+    "dist": [
+     [
+      false,
+      21
+     ],
+     [
+      true,
+      1
+     ]
+    ]
+   },
+   "indent": {
+    "principle": 0.0,
+    "basis": "기관 중앙값",
+    "N": 22,
+    "allowed": [
+     -42.6,
+     0.0
+    ],
+    "dist": [
+     [
+      0.0,
+      15
+     ],
+     [
+      -42.6,
+      3
+     ],
+     [
+      -37.3,
+      2
+     ],
+     [
+      -30.2,
+      1
+     ],
+     [
+      -36.6,
+      1
+     ]
+    ],
+    "para_allowed": [
+     -64.6,
+     0.0
+    ],
+    "para_n": 464
+   },
+   "left": {
+    "principle": 0.0,
+    "n": 9,
+    "N": 22,
+    "split": true,
+    "allowed": [
+     0.0,
+     10.0
+    ],
+    "avoid": [
+     5.0,
+     9.0,
+     15.0,
+     8.0
+    ],
+    "dist": [
+     [
+      10.0,
+      9
+     ],
+     [
+      0.0,
+      5
+     ],
+     [
+      4.0,
+      3
+     ],
+     [
+      15.0,
+      2
+     ],
+     [
+      5.0,
+      1
+     ],
+     [
+      9.0,
+      1
+     ]
+    ]
+   },
+   "prev": {
+    "principle": 0.0,
+    "n": 20,
+    "N": 22,
+    "split": false,
+    "allowed": [
+     0.0,
+     0.0
+    ],
+    "avoid": [
+     10.0,
+     2.0
+    ],
+    "dist": [
+     [
+      0.0,
+      20
+     ],
+     [
+      10.0,
+      1
+     ],
+     [
+      2.0,
+      1
+     ]
+    ]
+   },
+   "next": {
+    "principle": 0.0,
+    "n": 21,
+    "N": 22,
+    "split": false,
+    "allowed": [
+     0.0,
+     0.0
+    ],
+    "avoid": [
+     2.0
+    ],
+    "dist": [
+     [
+      0.0,
+      21
+     ],
+     [
+      2.0,
+      1
+     ]
+    ]
+   },
+   "align": {
+    "principle": "JUSTIFY",
+    "n": 22,
+    "N": 22,
+    "split": false,
+    "allowed": [
+     "JUSTIFY"
+    ],
+    "avoid": [],
+    "dist": [
+     [
+      "JUSTIFY",
+      22
+     ]
+    ]
+   },
+   "bold_ratio": {
+    "principle": 0.1,
+    "basis": "기관 중앙값",
+    "N": 22,
+    "allowed": [
+     0.0,
+     0.19
+    ],
+    "dist": [
+     [
+      0.0,
+      7
+     ],
+     [
+      0.06,
+      2
+     ],
+     [
+      0.18,
+      2
+     ],
+     [
+      0.13,
+      2
+     ],
+     [
+      0.1,
+      2
+     ],
+     [
+      0.04,
+      1
+     ]
+    ]
+   },
+   "multi_line": {
+    "principle": 0.0,
+    "basis": "기관 중앙값",
+    "N": 22,
+    "allowed": [
+     0.0,
+     0.0
+    ],
+    "dist": [
+     [
+      0.0,
+      22
+     ]
+    ]
+   },
+   "chars": {
+    "principle": 12,
+    "basis": "기관 중앙값",
+    "N": 22,
+    "allowed": [
+     9,
+     18.0
+    ],
+    "dist": [
+     [
+      12,
+      5
+     ],
+     [
+      11,
+      3
+     ],
+     [
+      13,
+      2
+     ],
+     [
+      10,
+      2
+     ],
+     [
+      14,
+      2
+     ],
+     [
+      9.0,
+      2
+     ]
+    ]
+   },
+   "pdf_size_check": {
+    "principle": null,
+    "n": 10,
+    "N": 28,
+    "split": true,
+    "allowed": [
+     16.0,
+     20.0
+    ],
+    "avoid": [
+     15.9,
+     60.0
+    ],
+    "dist": [
+     [
+      16.0,
+      10
+     ],
+     [
+      18.0,
+      6
+     ],
+     [
+      20.0,
+      4
+     ],
+     [
+      19.0,
+      3
+     ],
+     [
+      17.0,
+      3
+     ],
+     [
+      15.9,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "L2",
+   "role": "중제목(1. 2.)",
+   "zone": "본문",
+   "marker_class": "번호",
+   "family": "gothic",
+   "font": {
+    "principle": "HY헤드라인M",
+    "n": 7,
+    "N": 11,
+    "split": false,
+    "allowed": [
+     "HY헤드라인M",
+     "맑은 고딕"
+    ],
+    "avoid": [
+     "함초롬바탕",
+     "바탕"
+    ],
+    "dist": [
+     [
+      "HY헤드라인M",
+      7
+     ],
+     [
+      "맑은 고딕",
+      2
+     ],
+     [
+      "함초롬바탕",
+      1
+     ],
+     [
+      "바탕",
+      1
+     ]
+    ]
+   },
+   "size": {
+    "principle": 16.0,
+    "n": 5,
+    "N": 11,
+    "split": true,
+    "allowed": [
+     12.0,
+     16.0
+    ],
+    "avoid": [
+     14.0,
+     11.0,
+     18.0
+    ],
+    "dist": [
+     [
+      15.0,
+      5
+     ],
+     [
+      16.0,
+      2
+     ],
+     [
+      14.0,
+      1
+     ],
+     [
+      11.0,
+      1
+     ],
+     [
+      12.0,
+      1
+     ],
+     [
+      18.0,
+      1
+     ]
+    ],
+    "para_allowed": [
+     12.0,
+     18.0
+    ],
+    "para_n": 110
+   },
+   "ratio": {
+    "principle": 100,
+    "n": 11,
+    "N": 11,
+    "split": false,
+    "allowed": [
+     100,
+     100
+    ],
+    "avoid": [],
+    "dist": [
+     [
+      100,
+      11
+     ]
+    ],
+    "para_allowed": [
+     100,
+     100
+    ],
+    "para_n": 110
+   },
+   "spacing": {
+    "principle": 0,
+    "n": 9,
+    "N": 11,
+    "split": false,
+    "allowed": [
+     0,
+     1
+    ],
+    "avoid": [],
+    "dist": [
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      2
+     ]
+    ],
+    "para_allowed": [
+     -9,
+     0
+    ],
+    "para_n": 110,
+    "para_negative_share": 0.14
+   },
+   "ls": {
+    "principle": 160,
+    "basis": "기관 중앙값",
+    "N": 11,
+    "allowed": [
+     132,
+     180
+    ],
+    "dist": [
+     [
+      165,
+      3
+     ],
+     [
+      145,
+      1
+     ],
+     [
+      150,
+      1
+     ],
+     [
+      133,
+      1
+     ],
+     [
+      132,
+      1
+     ],
+     [
+      290,
+      1
+     ]
+    ],
+    "para_allowed": [
+     130,
+     290
+    ],
+    "para_n": 110
+   },
+   "bold": {
+    "principle": false,
+    "n": 9,
+    "N": 11,
+    "split": false,
+    "allowed": [
+     false
+    ],
+    "avoid": [],
+    "dist": [
+     [
+      false,
+      9
+     ],
+     [
+      true,
+      2
+     ]
+    ]
+   },
+   "indent": {
+    "principle": -19.5,
+    "basis": "기관 중앙값",
+    "N": 11,
+    "allowed": [
+     -29.0,
+     0.0
+    ],
+    "dist": [
+     [
+      0.0,
+      5
+     ],
+     [
+      -23.6,
+      2
+     ],
+     [
+      -30.3,
+      1
+     ],
+     [
+      -19.4,
+      1
+     ],
+     [
+      -29.0,
+      1
+     ],
+     [
+      -22.9,
+      1
+     ]
+    ],
+    "para_allowed": [
+     -40.0,
+     0.0
+    ],
+    "para_n": 110
+   },
+   "left": {
+    "principle": 0.0,
+    "n": 11,
+    "N": 11,
+    "split": false,
+    "allowed": [
+     0.0,
+     0.0
+    ],
+    "avoid": [],
+    "dist": [
+     [
+      0.0,
+      11
+     ]
+    ]
+   },
+   "prev": {
+    "principle": 0.0,
+    "n": 8,
+    "N": 11,
+    "split": false,
+    "allowed": [
+     0.0,
+     15.0
+    ],
+    "avoid": [
+     10.0
+    ],
+    "dist": [
+     [
+      0.0,
+      8
+     ],
+     [
+      15.0,
+      2
+     ],
+     [
+      10.0,
+      1
+     ]
+    ]
+   },
+   "next": {
+    "principle": 0.0,
+    "n": 10,
+    "N": 11,
+    "split": false,
+    "allowed": [
+     0.0,
+     0.0
+    ],
+    "avoid": [
+     3.0
+    ],
+    "dist": [
+     [
+      0.0,
+      10
+     ],
+     [
+      3.0,
+      1
+     ]
+    ]
+   },
+   "align": {
+    "principle": "JUSTIFY",
+    "n": 10,
+    "N": 11,
+    "split": false,
+    "allowed": [
+     "JUSTIFY"
+    ],
+    "avoid": [
+     "CENTER"
+    ],
+    "dist": [
+     [
+      "JUSTIFY",
+      10
+     ],
+     [
+      "CENTER",
+      1
+     ]
+    ]
+   },
+   "bold_ratio": {
+    "principle": 0.0,
+    "basis": "기관 중앙값",
+    "N": 11,
+    "allowed": [
+     0.0,
+     0.33
+    ],
+    "dist": [
+     [
+      0.0,
+      7
+     ],
+     [
+      0.015,
+      1
+     ],
+     [
+      0.83,
+      1
+     ],
+     [
+      0.33,
+      1
+     ],
+     [
+      0.25,
+      1
+     ]
+    ]
+   },
+   "multi_line": {
+    "principle": 0.0,
+    "basis": "기관 중앙값",
+    "N": 11,
+    "allowed": [
+     0.0,
+     0.0
+    ],
+    "dist": [
+     [
+      0.0,
+      10
+     ],
+     [
+      0.5,
+      1
+     ]
+    ]
+   },
+   "chars": {
+    "principle": 16,
+    "basis": "기관 중앙값",
+    "N": 11,
+    "allowed": [
+     11.5,
+     61
+    ],
+    "dist": [
+     [
+      15.5,
+      2
+     ],
+     [
+      76,
+      1
+     ],
+     [
+      14.5,
+      1
+     ],
+     [
+      41,
+      1
+     ],
+     [
+      61,
+      1
+     ],
+     [
+      47,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "L3",
+   "role": "항목",
+   "zone": "본문",
+   "marker_class": "□",
+   "family": "myeongjo",
+   "font": {
+    "principle": "함초롬바탕",
+    "n": 13,
+    "N": 21,
+    "split": false,
+    "allowed": [
+     "함초롬바탕",
+     "휴먼명조"
+    ],
+    "avoid": [
+     "한양신명조",
+     "HY헤드라인M",
+     "HY울릉도M"
+    ],
+    "dist": [
+     [
+      "함초롬바탕",
+      13
+     ],
+     [
+      "휴먼명조",
+      4
+     ],
+     [
+      "HY헤드라인M",
+      2
+     ],
+     [
+      "한양신명조",
+      1
+     ],
+     [
+      "HY울릉도M",
+      1
+     ]
+    ]
+   },
+   "size": {
+    "principle": 15.0,
+    "n": 20,
+    "N": 21,
+    "split": false,
+    "allowed": [
+     15.0,
+     15.0
+    ],
+    "avoid": [
+     16.0
+    ],
+    "dist": [
+     [
+      15.0,
+      20
+     ],
+     [
+      16.0,
+      1
+     ]
+    ],
+    "para_allowed": [
+     15.0,
+     15.0
+    ],
+    "para_n": 1467
+   },
+   "ratio": {
+    "principle": 100,
+    "n": 20,
+    "N": 21,
+    "split": false,
+    "allowed": [
+     100,
+     100
+    ],
+    "avoid": [
+     97
+    ],
+    "dist": [
+     [
+      100,
+      20
+     ],
+     [
+      97,
+      1
+     ]
+    ],
+    "para_allowed": [
+     100,
+     100
+    ],
+    "para_n": 1467
+   },
+   "spacing": {
+    "principle": 0,
+    "n": 18,
+    "N": 21,
+    "split": false,
+    "allowed": [
+     0,
+     0
+    ],
+    "avoid": [
+     -4,
+     3
+    ],
+    "dist": [
+     [
+      0,
+      18
+     ],
+     [
+      -4,
+      2
+     ],
+     [
+      3,
+      1
+     ]
+    ],
+    "para_allowed": [
+     -8,
+     0
+    ],
+    "para_n": 1467,
+    "para_negative_share": 0.41
+   },
+   "ls": {
+    "principle": 150,
+    "basis": "기관 중앙값",
+    "N": 21,
+    "allowed": [
+     140,
+     160
+    ],
+    "dist": [
+     [
+      160,
+      5
+     ],
+     [
+      150,
+      5
+     ],
+     [
+      155,
+      4
+     ],
+     [
+      140,
+      4
+     ],
+     [
+      142,
+      1
+     ],
+     [
+      135,
+      1
+     ]
+    ],
+    "para_allowed": [
+     130,
+     170
+    ],
+    "para_n": 1467
+   },
+   "bold": {
+    "principle": true,
+    "n": 17,
+    "N": 21,
+    "split": false,
+    "allowed": [
+     true
+    ],
+    "avoid": [],
+    "dist": [
+     [
+      true,
+      17
+     ],
+     [
+      false,
+      4
+     ]
+    ]
+   },
+   "indent": {
+    "principle": -22.0,
+    "basis": "기관 중앙값",
+    "N": 21,
+    "allowed": [
+     -24.4,
+     0.0
+    ],
+    "dist": [
+     [
+      0.0,
+      9
+     ],
+     [
+      -22.0,
+      3
+     ],
+     [
+      -30.4,
+      1
+     ],
+     [
+      -22.6,
+      1
+     ],
+     [
+      -22.4,
+      1
+     ],
+     [
+      -22.8,
+      1
+     ]
+    ],
+    "para_allowed": [
+     -30.4,
+     0.0
+    ],
+    "para_n": 1467
+   },
+   "left": {
+    "principle": 0.0,
+    "n": 21,
+    "N": 21,
+    "split": false,
+    "allowed": [
+     0.0,
+     0.0
+    ],
+    "avoid": [],
+    "dist": [
+     [
+      0.0,
+      21
+     ]
+    ]
+   },
+   "prev": {
+    "principle": 0.0,
+    "n": 18,
+    "N": 21,
+    "split": false,
+    "allowed": [
+     0.0,
+     2.0
+    ],
+    "avoid": [
+     15.0,
+     3.0
+    ],
+    "dist": [
+     [
+      0.0,
+      18
+     ],
+     [
+      15.0,
+      1
+     ],
+     [
+      3.0,
+      1
+     ],
+     [
+      2.0,
+      1
+     ]
+    ]
+   },
+   "next": {
+    "principle": 0.0,
+    "n": 20,
+    "N": 21,
+    "split": false,
+    "allowed": [
+     0.0,
+     0.0
+    ],
+    "avoid": [
+     2.0
+    ],
+    "dist": [
+     [
+      0.0,
+      20
+     ],
+     [
+      2.0,
+      1
+     ]
+    ]
+   },
+   "align": {
+    "principle": "JUSTIFY",
+    "n": 21,
+    "N": 21,
+    "split": false,
+    "allowed": [
+     "JUSTIFY"
+    ],
+    "avoid": [],
+    "dist": [
+     [
+      "JUSTIFY",
+      21
+     ]
+    ]
+   },
+   "bold_ratio": {
+    "principle": 0.6,
+    "basis": "기관 중앙값",
+    "N": 21,
+    "allowed": [
+     0.42000000000000004,
+     0.95
+    ],
+    "dist": [
+     [
+      0.95,
+      3
+     ],
+     [
+      0.5,
+      1
+     ],
+     [
+      0.615,
+      1
+     ],
+     [
+      0.1,
+      1
+     ],
+     [
+      0.42500000000000004,
+      1
+     ],
+     [
+      0.94,
+      1
+     ]
+    ]
+   },
+   "multi_line": {
+    "principle": 0.0,
+    "basis": "기관 중앙값",
+    "N": 21,
+    "allowed": [
+     0.0,
+     0.015
+    ],
+    "dist": [
+     [
+      0.0,
+      17
+     ],
+     [
+      0.02,
+      1
+     ],
+     [
+      0.015,
+      1
+     ],
+     [
+      0.005,
+      1
+     ],
+     [
+      0.145,
+      1
+     ]
+    ]
+   },
+   "chars": {
+    "principle": 42,
+    "basis": "기관 중앙값",
+    "N": 21,
+    "allowed": [
+     25,
+     70.0
+    ],
+    "dist": [
+     [
+      30.0,
+      3
+     ],
+     [
+      45.0,
+      2
+     ],
+     [
+      25,
+      2
+     ],
+     [
+      64,
+      1
+     ],
+     [
+      72,
+      1
+     ],
+     [
+      19.5,
+      1
+     ]
+    ]
+   },
+   "pdf_size_check": {
+    "principle": 15.0,
+    "n": 24,
+    "N": 28,
+    "split": false,
+    "allowed": [
+     14.7,
+     15.0
+    ],
+    "avoid": [
+     15.5,
+     14.5,
+     14.0
+    ],
+    "dist": [
+     [
+      15.0,
+      24
+     ],
+     [
+      14.7,
+      1
+     ],
+     [
+      15.5,
+      1
+     ],
+     [
+      14.5,
+      1
+     ],
+     [
+      14.0,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "L4",
+   "role": "본문",
+   "zone": "본문",
+   "marker_class": "○",
+   "family": "myeongjo",
+   "font": {
+    "principle": "함초롬바탕",
+    "n": 14,
+    "N": 22,
+    "split": false,
+    "allowed": [
+     "함초롬바탕",
+     "휴먼명조"
+    ],
+    "avoid": [
+     "한양신명조"
+    ],
+    "dist": [
+     [
+      "함초롬바탕",
+      14
+     ],
+     [
+      "휴먼명조",
+      7
+     ],
+     [
+      "한양신명조",
+      1
+     ]
+    ]
+   },
+   "size": {
+    "principle": 15.0,
+    "n": 22,
+    "N": 22,
+    "split": false,
+    "allowed": [
+     15.0,
+     15.0
+    ],
+    "avoid": [],
+    "dist": [
+     [
+      15.0,
+      22
+     ]
+    ],
+    "para_allowed": [
+     15.0,
+     15.0
+    ],
+    "para_n": 3321
+   },
+   "ratio": {
+    "principle": 100,
+    "n": 22,
+    "N": 22,
+    "split": false,
+    "allowed": [
+     100,
+     100
+    ],
+    "avoid": [],
+    "dist": [
+     [
+      100,
+      22
+     ]
+    ],
+    "para_allowed": [
+     100,
+     100
+    ],
+    "para_n": 3321
+   },
+   "spacing": {
+    "principle": 0,
+    "n": 19,
+    "N": 22,
+    "split": false,
+    "allowed": [
+     -3,
+     0
+    ],
+    "avoid": [
+     -7,
+     -6
+    ],
+    "dist": [
+     [
+      0,
+      19
+     ],
+     [
+      -3,
+      1
+     ],
+     [
+      -7,
+      1
+     ],
+     [
+      -6,
+      1
+     ]
+    ],
+    "para_allowed": [
+     -11,
+     0
+    ],
+    "para_n": 3321,
+    "para_negative_share": 0.62
+   },
+   "ls": {
+    "principle": 155,
+    "basis": "기관 중앙값",
+    "N": 22,
+    "allowed": [
+     142,
+     166
+    ],
+    "dist": [
+     [
+      150,
+      6
+     ],
+     [
+      160,
+      5
+     ],
+     [
+      155,
+      3
+     ],
+     [
+      142,
+      2
+     ],
+     [
+      145,
+      1
+     ],
+     [
+      170,
+      1
+     ]
+    ],
+    "para_allowed": [
+     135,
+     170
+    ],
+    "para_n": 3321
+   },
+   "bold": {
+    "principle": true,
+    "n": 13,
+    "N": 22,
+    "split": false,
+    "allowed": [
+     true,
+     false
+    ],
+    "avoid": [],
+    "dist": [
+     [
+      true,
+      13
+     ],
+     [
+      false,
+      9
+     ]
+    ]
+   },
+   "indent": {
+    "principle": -30.0,
+    "basis": "기관 중앙값",
+    "N": 22,
+    "allowed": [
+     -30.4,
+     -29.5
+    ],
+    "dist": [
+     [
+      -29.5,
+      4
+     ],
+     [
+      -30.0,
+      4
+     ],
+     [
+      -29.9,
+      3
+     ],
+     [
+      -29.6,
+      2
+     ],
+     [
+      -30.4,
+      1
+     ],
+     [
+      -30.3,
+      1
+     ]
+    ],
+    "para_allowed": [
+     -32.9,
+     -29.5
+    ],
+    "para_n": 3321
+   },
+   "left": {
+    "principle": 0.0,
+    "n": 22,
+    "N": 22,
+    "split": false,
+    "allowed": [
+     0.0,
+     0.0
+    ],
+    "avoid": [],
+    "dist": [
+     [
+      0.0,
+      22
+     ]
+    ]
+   },
+   "prev": {
+    "principle": 0.0,
+    "n": 19,
+    "N": 22,
+    "split": false,
+    "allowed": [
+     0.0,
+     2.0
+    ],
+    "avoid": [
+     10.0,
+     3.0
+    ],
+    "dist": [
+     [
+      0.0,
+      19
+     ],
+     [
+      10.0,
+      1
+     ],
+     [
+      3.0,
+      1
+     ],
+     [
+      2.0,
+      1
+     ]
+    ]
+   },
+   "next": {
+    "principle": 0.0,
+    "n": 20,
+    "N": 22,
+    "split": false,
+    "allowed": [
+     0.0,
+     0.0
+    ],
+    "avoid": [
+     3.0,
+     2.0
+    ],
+    "dist": [
+     [
+      0.0,
+      20
+     ],
+     [
+      3.0,
+      1
+     ],
+     [
+      2.0,
+      1
+     ]
+    ]
+   },
+   "align": {
+    "principle": "JUSTIFY",
+    "n": 21,
+    "N": 22,
+    "split": false,
+    "allowed": [
+     "JUSTIFY"
+    ],
+    "avoid": [
+     "DISTRIBUTE"
+    ],
+    "dist": [
+     [
+      "JUSTIFY",
+      21
+     ],
+     [
+      "DISTRIBUTE",
+      1
+     ]
+    ]
+   },
+   "bold_ratio": {
+    "principle": 0.5,
+    "basis": "기관 중앙값",
+    "N": 22,
+    "allowed": [
+     0.37,
+     0.54
+    ],
+    "dist": [
+     [
+      0.51,
+      3
+     ],
+     [
+      0.53,
+      3
+     ],
+     [
+      0.47,
+      2
+     ],
+     [
+      0.535,
+      1
+     ],
+     [
+      0.03,
+      1
+     ],
+     [
+      0.33499999999999996,
+      1
+     ]
+    ]
+   },
+   "multi_line": {
+    "principle": 0.0,
+    "basis": "기관 중앙값",
+    "N": 22,
+    "allowed": [
+     0.0,
+     0.03
+    ],
+    "dist": [
+     [
+      0.0,
+      15
+     ],
+     [
+      0.01,
+      3
+     ],
+     [
+      0.03,
+      1
+     ],
+     [
+      0.395,
+      1
+     ],
+     [
+      0.05,
+      1
+     ],
+     [
+      0.02,
+      1
+     ]
+    ]
+   },
+   "chars": {
+    "principle": 71,
+    "basis": "기관 중앙값",
+    "N": 22,
+    "allowed": [
+     64,
+     81
+    ],
+    "dist": [
+     [
+      74.0,
+      4
+     ],
+     [
+      69,
+      2
+     ],
+     [
+      67,
+      2
+     ],
+     [
+      78.0,
+      2
+     ],
+     [
+      82,
+      2
+     ],
+     [
+      64,
+      1
+     ]
+    ]
+   },
+   "pdf_size_check": {
+    "principle": 15.0,
+    "n": 25,
+    "N": 28,
+    "split": false,
+    "allowed": [
+     14.7,
+     15.0
+    ],
+    "avoid": [
+     11.0
+    ],
+    "dist": [
+     [
+      15.0,
+      25
+     ],
+     [
+      14.7,
+      2
+     ],
+     [
+      11.0,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "L5",
+   "role": "세부",
+   "zone": "본문",
+   "marker_class": "-",
+   "family": "myeongjo",
+   "font": {
+    "principle": "함초롬바탕",
+    "n": 11,
+    "N": 18,
+    "split": false,
+    "allowed": [
+     "함초롬바탕",
+     "휴먼명조"
+    ],
+    "avoid": [],
+    "dist": [
+     [
+      "함초롬바탕",
+      11
+     ],
+     [
+      "휴먼명조",
+      7
+     ]
+    ]
+   },
+   "size": {
+    "principle": 15.0,
+    "n": 18,
+    "N": 18,
+    "split": false,
+    "allowed": [
+     15.0,
+     15.0
+    ],
+    "avoid": [],
+    "dist": [
+     [
+      15.0,
+      18
+     ]
+    ],
+    "para_allowed": [
+     15.0,
+     15.0
+    ],
+    "para_n": 873
+   },
+   "ratio": {
+    "principle": 100,
+    "n": 18,
+    "N": 18,
+    "split": false,
+    "allowed": [
+     100,
+     100
+    ],
+    "avoid": [],
+    "dist": [
+     [
+      100,
+      18
+     ]
+    ],
+    "para_allowed": [
+     100,
+     100
+    ],
+    "para_n": 873
+   },
+   "spacing": {
+    "principle": 0,
+    "n": 13,
+    "N": 18,
+    "split": false,
+    "allowed": [
+     -11,
+     0
+    ],
+    "avoid": [
+     -3,
+     -15,
+     -6,
+     -5
+    ],
+    "dist": [
+     [
+      0,
+      13
+     ],
+     [
+      -3,
+      1
+     ],
+     [
+      -15,
+      1
+     ],
+     [
+      -6,
+      1
+     ],
+     [
+      -5,
+      1
+     ],
+     [
+      -11,
+      1
+     ]
+    ],
+    "para_allowed": [
+     -11,
+     0
+    ],
+    "para_n": 873,
+    "para_negative_share": 0.67
+   },
+   "ls": {
+    "principle": 155,
+    "basis": "기관 중앙값",
+    "N": 18,
+    "allowed": [
+     130,
+     160
+    ],
+    "dist": [
+     [
+      160,
+      6
+     ],
+     [
+      155,
+      2
+     ],
+     [
+      140,
+      2
+     ],
+     [
+      150,
+      2
+     ],
+     [
+      123,
+      1
+     ],
+     [
+      130,
+      1
+     ]
+    ],
+    "para_allowed": [
+     135,
+     170
+    ],
+    "para_n": 873
+   },
+   "bold": {
+    "principle": true,
+    "n": 12,
+    "N": 18,
+    "split": false,
+    "allowed": [
+     true,
+     false
+    ],
+    "avoid": [],
+    "dist": [
+     [
+      true,
+      12
+     ],
+     [
+      false,
+      6
+     ]
+    ]
+   },
+   "indent": {
+    "principle": -34.5,
+    "basis": "기관 중앙값",
+    "N": 18,
+    "allowed": [
+     -38.3,
+     -27.6
+    ],
+    "dist": [
+     [
+      -34.9,
+      2
+     ],
+     [
+      -38.2,
+      2
+     ],
+     [
+      -38.3,
+      2
+     ],
+     [
+      -38.1,
+      1
+     ],
+     [
+      -27.6,
+      1
+     ],
+     [
+      -30.1,
+      1
+     ]
+    ],
+    "para_allowed": [
+     -38.7,
+     -30.7
+    ],
+    "para_n": 873
+   },
+   "left": {
+    "principle": 0.0,
+    "n": 18,
+    "N": 18,
+    "split": false,
+    "allowed": [
+     0.0,
+     0.0
+    ],
+    "avoid": [],
+    "dist": [
+     [
+      0.0,
+      18
+     ]
+    ]
+   },
+   "prev": {
+    "principle": 0.0,
+    "n": 15,
+    "N": 18,
+    "split": false,
+    "allowed": [
+     0.0,
+     3.0
+    ],
+    "avoid": [
+     10.0,
+     5.0
+    ],
+    "dist": [
+     [
+      0.0,
+      15
+     ],
+     [
+      10.0,
+      1
+     ],
+     [
+      5.0,
+      1
+     ],
+     [
+      3.0,
+      1
+     ]
+    ]
+   },
+   "next": {
+    "principle": 0.0,
+    "n": 16,
+    "N": 18,
+    "split": false,
+    "allowed": [
+     0.0,
+     0.0
+    ],
+    "avoid": [
+     3.0,
+     2.0
+    ],
+    "dist": [
+     [
+      0.0,
+      16
+     ],
+     [
+      3.0,
+      1
+     ],
+     [
+      2.0,
+      1
+     ]
+    ]
+   },
+   "align": {
+    "principle": "JUSTIFY",
+    "n": 18,
+    "N": 18,
+    "split": false,
+    "allowed": [
+     "JUSTIFY"
+    ],
+    "avoid": [],
+    "dist": [
+     [
+      "JUSTIFY",
+      18
+     ]
+    ]
+   },
+   "bold_ratio": {
+    "principle": 0.5,
+    "basis": "기관 중앙값",
+    "N": 18,
+    "allowed": [
+     0.09,
+     0.565
+    ],
+    "dist": [
+     [
+      0.51,
+      2
+     ],
+     [
+      0.55,
+      2
+     ],
+     [
+      0.43,
+      1
+     ],
+     [
+      0.54,
+      1
+     ],
+     [
+      0.565,
+      1
+     ],
+     [
+      0.03,
+      1
+     ]
+    ]
+   },
+   "multi_line": {
+    "principle": 0.0,
+    "basis": "기관 중앙값",
+    "N": 18,
+    "allowed": [
+     0.0,
+     0.0
+    ],
+    "dist": [
+     [
+      0.0,
+      17
+     ],
+     [
+      0.23,
+      1
+     ]
+    ]
+   },
+   "chars": {
+    "principle": 63,
+    "basis": "기관 중앙값",
+    "N": 18,
+    "allowed": [
+     42,
+     72
+    ],
+    "dist": [
+     [
+      70,
+      2
+     ],
+     [
+      64,
+      2
+     ],
+     [
+      42,
+      2
+     ],
+     [
+      73,
+      2
+     ],
+     [
+      72,
+      1
+     ],
+     [
+      69.0,
+      1
+     ]
+    ]
+   },
+   "pdf_size_check": {
+    "principle": 15.0,
+    "n": 15,
+    "N": 26,
+    "split": false,
+    "allowed": [
+     10.0,
+     15.0
+    ],
+    "avoid": [
+     12.0,
+     14.0,
+     14.6
+    ],
+    "dist": [
+     [
+      15.0,
+      15
+     ],
+     [
+      10.0,
+      4
+     ],
+     [
+      11.0,
+      3
+     ],
+     [
+      12.0,
+      2
+     ],
+     [
+      14.0,
+      1
+     ],
+     [
+      14.6,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "L6",
+   "role": "부연",
+   "zone": "본문",
+   "marker_class": "·",
+   "family": "myeongjo",
+   "font": {
+    "principle": "휴먼명조",
+    "n": 1,
+    "N": 1,
+    "split": false,
+    "allowed": [
+     "휴먼명조"
+    ],
+    "avoid": [],
+    "dist": [
+     [
+      "휴먼명조",
+      1
+     ]
+    ]
+   },
+   "size": {
+    "principle": 15.0,
+    "n": 1,
+    "N": 1,
+    "split": false,
+    "allowed": [
+     15.0,
+     15.0
+    ],
+    "avoid": [],
+    "dist": [
+     [
+      15.0,
+      1
+     ]
+    ]
+   },
+   "ratio": {
+    "principle": 100,
+    "n": 1,
+    "N": 1,
+    "split": false,
+    "allowed": [
+     100,
+     100
+    ],
+    "avoid": [],
+    "dist": [
+     [
+      100,
+      1
+     ]
+    ]
+   },
+   "spacing": {
+    "principle": 0,
+    "n": 1,
+    "N": 1,
+    "split": false,
+    "allowed": [
+     0,
+     0
+    ],
+    "avoid": [],
+    "dist": [
+     [
+      0,
+      1
+     ]
+    ],
+    "para_negative_share": 0.08
+   },
+   "ls": {
+    "principle": 175,
+    "basis": "기관 중앙값",
+    "N": 1,
+    "allowed": [
+     175,
+     175
+    ],
+    "dist": [
+     [
+      175,
+      1
+     ]
+    ]
+   },
+   "bold": {
+    "principle": false,
+    "n": 1,
+    "N": 1,
+    "split": false,
+    "allowed": [
+     false
+    ],
+    "avoid": [],
+    "dist": [
+     [
+      false,
+      1
+     ]
+    ]
+   },
+   "indent": {
+    "principle": -45.5,
+    "basis": "기관 중앙값",
+    "N": 1,
+    "allowed": [
+     -45.5,
+     -45.5
+    ],
+    "dist": [
+     [
+      -45.5,
+      1
+     ]
+    ]
+   },
+   "left": {
+    "principle": 0.0,
+    "n": 1,
+    "N": 1,
+    "split": false,
+    "allowed": [
+     0.0,
+     0.0
+    ],
+    "avoid": [],
+    "dist": [
+     [
+      0.0,
+      1
+     ]
+    ]
+   },
+   "prev": {
+    "principle": 0.0,
+    "n": 1,
+    "N": 1,
+    "split": false,
+    "allowed": [
+     0.0,
+     0.0
+    ],
+    "avoid": [],
+    "dist": [
+     [
+      0.0,
+      1
+     ]
+    ]
+   },
+   "next": {
+    "principle": 0.0,
+    "n": 1,
+    "N": 1,
+    "split": false,
+    "allowed": [
+     0.0,
+     0.0
+    ],
+    "avoid": [],
+    "dist": [
+     [
+      0.0,
+      1
+     ]
+    ]
+   },
+   "align": {
+    "principle": "JUSTIFY",
+    "n": 1,
+    "N": 1,
+    "split": false,
+    "allowed": [
+     "JUSTIFY"
+    ],
+    "avoid": [],
+    "dist": [
+     [
+      "JUSTIFY",
+      1
+     ]
+    ]
+   },
+   "bold_ratio": {
+    "principle": 0.5,
+    "basis": "기관 중앙값",
+    "N": 1,
+    "allowed": [
+     0.52,
+     0.52
+    ],
+    "dist": [
+     [
+      0.52,
+      1
+     ]
+    ]
+   },
+   "multi_line": {
+    "principle": 0.0,
+    "basis": "기관 중앙값",
+    "N": 1,
+    "allowed": [
+     0.0,
+     0.0
+    ],
+    "dist": [
+     [
+      0.0,
+      1
+     ]
+    ]
+   },
+   "chars": {
+    "principle": 72,
+    "basis": "기관 중앙값",
+    "N": 1,
+    "allowed": [
+     72,
+     72
+    ],
+    "dist": [
+     [
+      72,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "N0",
+   "role": "참고(※)",
+   "zone": "본문",
+   "marker_class": "※",
+   "family": "gothic",
+   "font": {
+    "principle": "맑은 고딕",
+    "n": 14,
+    "N": 14,
+    "split": false,
+    "allowed": [
+     "맑은 고딕"
+    ],
+    "avoid": [],
+    "dist": [
+     [
+      "맑은 고딕",
+      14
+     ]
+    ]
+   },
+   "size": {
+    "principle": 12.0,
+    "n": 13,
+    "N": 14,
+    "split": false,
+    "allowed": [
+     12.0,
+     12.0
+    ],
+    "avoid": [
+     12.5
+    ],
+    "dist": [
+     [
+      12.0,
+      13
+     ],
+     [
+      12.5,
+      1
+     ]
+    ],
+    "para_allowed": [
+     12.0,
+     12.0
+    ],
+    "para_n": 532
+   },
+   "ratio": {
+    "principle": 100,
+    "n": 14,
+    "N": 14,
+    "split": false,
+    "allowed": [
+     100,
+     100
+    ],
+    "avoid": [],
+    "dist": [
+     [
+      100,
+      14
+     ]
+    ],
+    "para_allowed": [
+     100,
+     100
+    ],
+    "para_n": 532
+   },
+   "spacing": {
+    "principle": 0,
+    "n": 11,
+    "N": 14,
+    "split": false,
+    "allowed": [
+     -1,
+     0
+    ],
+    "avoid": [
+     -10
+    ],
+    "dist": [
+     [
+      0,
+      11
+     ],
+     [
+      -1,
+      2
+     ],
+     [
+      -10,
+      1
+     ]
+    ],
+    "para_allowed": [
+     -14,
+     0
+    ],
+    "para_n": 532,
+    "para_negative_share": 0.59
+   },
+   "ls": {
+    "principle": 150,
+    "basis": "기관 중앙값",
+    "N": 14,
+    "allowed": [
+     140,
+     170
+    ],
+    "dist": [
+     [
+      150,
+      3
+     ],
+     [
+      160,
+      3
+     ],
+     [
+      140,
+      3
+     ],
+     [
+      170,
+      1
+     ],
+     [
+      142,
+      1
+     ],
+     [
+      135,
+      1
+     ]
+    ],
+    "para_allowed": [
+     135,
+     170
+    ],
+    "para_n": 532
+   },
+   "bold": {
+    "principle": false,
+    "n": 14,
+    "N": 14,
+    "split": false,
+    "allowed": [
+     false
+    ],
+    "avoid": [],
+    "dist": [
+     [
+      false,
+      14
+     ]
+    ]
+   },
+   "indent": {
+    "principle": -33.5,
+    "basis": "기관 중앙값",
+    "N": 14,
+    "allowed": [
+     -46.1,
+     -22.9
+    ],
+    "dist": [
+     [
+      -45.6,
+      2
+     ],
+     [
+      -29.0,
+      2
+     ],
+     [
+      -46.1,
+      1
+     ],
+     [
+      -27.6,
+      1
+     ],
+     [
+      -33.6,
+      1
+     ],
+     [
+      -39.6,
+      1
+     ]
+    ],
+    "para_allowed": [
+     -48.3,
+     -29.4
+    ],
+    "para_n": 532
+   },
+   "left": {
+    "principle": 0.0,
+    "n": 14,
+    "N": 14,
+    "split": false,
+    "allowed": [
+     0.0,
+     0.0
+    ],
+    "avoid": [],
+    "dist": [
+     [
+      0.0,
+      14
+     ]
+    ]
+   },
+   "prev": {
+    "principle": 0.0,
+    "n": 12,
+    "N": 14,
+    "split": false,
+    "allowed": [
+     0.0,
+     2.0
+    ],
+    "avoid": [
+     5.0
+    ],
+    "dist": [
+     [
+      0.0,
+      12
+     ],
+     [
+      5.0,
+      1
+     ],
+     [
+      2.0,
+      1
+     ]
+    ]
+   },
+   "next": {
+    "principle": 0.0,
+    "n": 12,
+    "N": 14,
+    "split": false,
+    "allowed": [
+     0.0,
+     2.0
+    ],
+    "avoid": [
+     3.0
+    ],
+    "dist": [
+     [
+      0.0,
+      12
+     ],
+     [
+      3.0,
+      1
+     ],
+     [
+      2.0,
+      1
+     ]
+    ]
+   },
+   "align": {
+    "principle": "JUSTIFY",
+    "n": 13,
+    "N": 14,
+    "split": false,
+    "allowed": [
+     "JUSTIFY"
+    ],
+    "avoid": [
+     "RIGHT"
+    ],
+    "dist": [
+     [
+      "JUSTIFY",
+      13
+     ],
+     [
+      "RIGHT",
+      1
+     ]
+    ]
+   },
+   "bold_ratio": {
+    "principle": 0.05,
+    "basis": "기관 중앙값",
+    "N": 14,
+    "allowed": [
+     0.0,
+     0.12000000000000001
+    ],
+    "dist": [
+     [
+      0.0,
+      4
+     ],
+     [
+      0.06,
+      1
+     ],
+     [
+      0.04,
+      1
+     ],
+     [
+      0.030000000000000002,
+      1
+     ],
+     [
+      0.29,
+      1
+     ],
+     [
+      0.049999999999999996,
+      1
+     ]
+    ]
+   },
+   "multi_line": {
+    "principle": 0.0,
+    "basis": "기관 중앙값",
+    "N": 14,
+    "allowed": [
+     0.0,
+     0.03
+    ],
+    "dist": [
+     [
+      0.0,
+      12
+     ],
+     [
+      0.11,
+      1
+     ],
+     [
+      0.03,
+      1
+     ]
+    ]
+   },
+   "chars": {
+    "principle": 53,
+    "basis": "기관 중앙값",
+    "N": 14,
+    "allowed": [
+     41.5,
+     74.0
+    ],
+    "dist": [
+     [
+      54,
+      1
+     ],
+     [
+      58.5,
+      1
+     ],
+     [
+      50.5,
+      1
+     ],
+     [
+      52,
+      1
+     ],
+     [
+      57.5,
+      1
+     ],
+     [
+      59.0,
+      1
+     ]
+    ]
+   },
+   "pdf_size_check": {
+    "principle": 12.0,
+    "n": 20,
+    "N": 26,
+    "split": false,
+    "allowed": [
+     10.6,
+     12.0
+    ],
+    "avoid": [
+     11.4,
+     14.0,
+     10.0,
+     11.0,
+     9.6
+    ],
+    "dist": [
+     [
+      12.0,
+      20
+     ],
+     [
+      11.4,
+      1
+     ],
+     [
+      10.6,
+      1
+     ],
+     [
+      14.0,
+      1
+     ],
+     [
+      10.0,
+      1
+     ],
+     [
+      11.0,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "N1",
+   "role": "근거·각주(*)",
+   "zone": "본문",
+   "marker_class": "*",
+   "family": "gothic",
+   "font": {
+    "principle": "맑은 고딕",
+    "n": 21,
+    "N": 21,
+    "split": false,
+    "allowed": [
+     "맑은 고딕"
+    ],
+    "avoid": [],
+    "dist": [
+     [
+      "맑은 고딕",
+      21
+     ]
+    ]
+   },
+   "size": {
+    "principle": 12.0,
+    "n": 20,
+    "N": 21,
+    "split": false,
+    "allowed": [
+     12.0,
+     12.0
+    ],
+    "avoid": [
+     12.5
+    ],
+    "dist": [
+     [
+      12.0,
+      20
+     ],
+     [
+      12.5,
+      1
+     ]
+    ],
+    "para_allowed": [
+     12.0,
+     12.0
+    ],
+    "para_n": 2364
+   },
+   "ratio": {
+    "principle": 100,
+    "n": 21,
+    "N": 21,
+    "split": false,
+    "allowed": [
+     100,
+     100
+    ],
+    "avoid": [],
+    "dist": [
+     [
+      100,
+      21
+     ]
+    ],
+    "para_allowed": [
+     95,
+     100
+    ],
+    "para_n": 2364
+   },
+   "spacing": {
+    "principle": 0,
+    "n": 20,
+    "N": 21,
+    "split": false,
+    "allowed": [
+     0,
+     0
+    ],
+    "avoid": [
+     -5
+    ],
+    "dist": [
+     [
+      0,
+      20
+     ],
+     [
+      -5,
+      1
+     ]
+    ],
+    "para_allowed": [
+     -13,
+     0
+    ],
+    "para_n": 2364,
+    "para_negative_share": 0.57
+   },
+   "ls": {
+    "principle": 155,
+    "basis": "기관 중앙값",
+    "N": 21,
+    "allowed": [
+     135,
+     165
+    ],
+    "dist": [
+     [
+      155,
+      5
+     ],
+     [
+      160,
+      3
+     ],
+     [
+      140,
+      3
+     ],
+     [
+      165,
+      3
+     ],
+     [
+      123,
+      1
+     ],
+     [
+      190,
+      1
+     ]
+    ],
+    "para_allowed": [
+     130,
+     170
+    ],
+    "para_n": 2364
+   },
+   "bold": {
+    "principle": false,
+    "n": 21,
+    "N": 21,
+    "split": false,
+    "allowed": [
+     false
+    ],
+    "avoid": [],
+    "dist": [
+     [
+      false,
+      21
+     ]
+    ]
+   },
+   "indent": {
+    "principle": -35.0,
+    "basis": "기관 중앙값",
+    "N": 21,
+    "allowed": [
+     -41.3,
+     -29.0
+    ],
+    "dist": [
+     [
+      -29.0,
+      6
+     ],
+     [
+      -35.1,
+      5
+     ],
+     [
+      -41.3,
+      2
+     ],
+     [
+      0.0,
+      2
+     ],
+     [
+      -47.1,
+      1
+     ],
+     [
+      -36.1,
+      1
+     ]
+    ],
+    "para_allowed": [
+     -42.4,
+     -26.2
+    ],
+    "para_n": 2364
+   },
+   "left": {
+    "principle": 0.0,
+    "n": 21,
+    "N": 21,
+    "split": false,
+    "allowed": [
+     0.0,
+     0.0
+    ],
+    "avoid": [],
+    "dist": [
+     [
+      0.0,
+      21
+     ]
+    ]
+   },
+   "prev": {
+    "principle": 0.0,
+    "n": 20,
+    "N": 21,
+    "split": false,
+    "allowed": [
+     0.0,
+     0.0
+    ],
+    "avoid": [
+     5.0
+    ],
+    "dist": [
+     [
+      0.0,
+      20
+     ],
+     [
+      5.0,
+      1
+     ]
+    ]
+   },
+   "next": {
+    "principle": 0.0,
+    "n": 20,
+    "N": 21,
+    "split": false,
+    "allowed": [
+     0.0,
+     0.0
+    ],
+    "avoid": [
+     2.0
+    ],
+    "dist": [
+     [
+      0.0,
+      20
+     ],
+     [
+      2.0,
+      1
+     ]
+    ]
+   },
+   "align": {
+    "principle": "JUSTIFY",
+    "n": 21,
+    "N": 21,
+    "split": false,
+    "allowed": [
+     "JUSTIFY"
+    ],
+    "avoid": [],
+    "dist": [
+     [
+      "JUSTIFY",
+      21
+     ]
+    ]
+   },
+   "bold_ratio": {
+    "principle": 0.0,
+    "basis": "기관 중앙값",
+    "N": 21,
+    "allowed": [
+     0.0,
+     0.05
+    ],
+    "dist": [
+     [
+      0.0,
+      9
+     ],
+     [
+      0.01,
+      3
+     ],
+     [
+      0.02,
+      2
+     ],
+     [
+      0.03,
+      2
+     ],
+     [
+      0.09,
+      1
+     ],
+     [
+      0.030000000000000002,
+      1
+     ]
+    ]
+   },
+   "multi_line": {
+    "principle": 0.0,
+    "basis": "기관 중앙값",
+    "N": 21,
+    "allowed": [
+     0.0,
+     0.03
+    ],
+    "dist": [
+     [
+      0.0,
+      15
+     ],
+     [
+      0.03,
+      2
+     ],
+     [
+      0.01,
+      1
+     ],
+     [
+      0.04,
+      1
+     ],
+     [
+      0.175,
+      1
+     ],
+     [
+      0.015,
+      1
+     ]
+    ]
+   },
+   "chars": {
+    "principle": 53,
+    "basis": "기관 중앙값",
+    "N": 21,
+    "allowed": [
+     49,
+     74
+    ],
+    "dist": [
+     [
+      50.0,
+      3
+     ],
+     [
+      51.0,
+      3
+     ],
+     [
+      53.0,
+      2
+     ],
+     [
+      57.0,
+      2
+     ],
+     [
+      54,
+      1
+     ],
+     [
+      48,
+      1
+     ]
+    ]
+   },
+   "pdf_size_check": {
+    "principle": 12.0,
+    "n": 27,
+    "N": 28,
+    "split": false,
+    "allowed": [
+     12.0,
+     12.0
+    ],
+    "avoid": [
+     11.7
+    ],
+    "dist": [
+     [
+      12.0,
+      27
+     ],
+     [
+      11.7,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "C",
+   "role": "표·그림 제목(< >)",
+   "zone": "*",
+   "marker_class": "<",
+   "family": "gothic",
+   "font": {
+    "principle": "맑은 고딕",
+    "n": 12,
+    "N": 17,
+    "split": false,
+    "allowed": [
+     "맑은 고딕",
+     "HY헤드라인M"
+    ],
+    "avoid": [
+     "함초롬바탕",
+     "한컴 고딕"
+    ],
+    "dist": [
+     [
+      "맑은 고딕",
+      12
+     ],
+     [
+      "HY헤드라인M",
+      3
+     ],
+     [
+      "함초롬바탕",
+      1
+     ],
+     [
+      "한컴 고딕",
+      1
+     ]
+    ]
+   },
+   "size": {
+    "principle": 12.0,
+    "n": 13,
+    "N": 17,
+    "split": false,
+    "allowed": [
+     11.0,
+     12.0
+    ],
+    "avoid": [
+     10.0
+    ],
+    "dist": [
+     [
+      12.0,
+      13
+     ],
+     [
+      15.0,
+      2
+     ],
+     [
+      10.0,
+      1
+     ],
+     [
+      11.0,
+      1
+     ]
+    ],
+    "para_allowed": [
+     11.0,
+     13.0
+    ],
+    "para_n": 382
+   },
+   "ratio": {
+    "principle": 100,
+    "n": 16,
+    "N": 17,
+    "split": false,
+    "allowed": [
+     100,
+     100
+    ],
+    "avoid": [
+     99
+    ],
+    "dist": [
+     [
+      100,
+      16
+     ],
+     [
+      99,
+      1
+     ]
+    ],
+    "para_allowed": [
+     100,
+     100
+    ],
+    "para_n": 382
+   },
+   "spacing": {
+    "principle": 0,
+    "n": 15,
+    "N": 17,
+    "split": false,
+    "allowed": [
+     -3,
+     0
+    ],
+    "avoid": [
+     -10
+    ],
+    "dist": [
+     [
+      0,
+      15
+     ],
+     [
+      -10,
+      1
+     ],
+     [
+      -3,
+      1
+     ]
+    ],
+    "para_allowed": [
+     -5,
+     0
+    ],
+    "para_n": 382,
+    "para_negative_share": 0.28
+   },
+   "ls": {
+    "principle": 160,
+    "basis": "기관 중앙값",
+    "N": 17,
+    "allowed": [
+     128,
+     160
+    ],
+    "dist": [
+     [
+      160,
+      11
+     ],
+     [
+      140,
+      2
+     ],
+     [
+      165,
+      1
+     ],
+     [
+      130,
+      1
+     ],
+     [
+      128,
+      1
+     ],
+     [
+      125,
+      1
+     ]
+    ],
+    "para_allowed": [
+     125,
+     160
+    ],
+    "para_n": 382
+   },
+   "bold": {
+    "principle": true,
+    "n": 11,
+    "N": 17,
+    "split": false,
+    "allowed": [
+     true,
+     false
+    ],
+    "avoid": [],
+    "dist": [
+     [
+      true,
+      11
+     ],
+     [
+      false,
+      6
+     ]
+    ]
+   },
+   "indent": {
+    "principle": 0.0,
+    "basis": "기관 중앙값",
+    "N": 17,
+    "allowed": [
+     -29.7,
+     0.0
+    ],
+    "dist": [
+     [
+      0.0,
+      14
+     ],
+     [
+      -28.3,
+      1
+     ],
+     [
+      -36.2,
+      1
+     ],
+     [
+      -29.7,
+      1
+     ]
+    ],
+    "para_allowed": [
+     -35.1,
+     0.0
+    ],
+    "para_n": 382
+   },
+   "left": {
+    "principle": 0.0,
+    "n": 17,
+    "N": 17,
+    "split": false,
+    "allowed": [
+     0.0,
+     0.0
+    ],
+    "avoid": [],
+    "dist": [
+     [
+      0.0,
+      17
+     ]
+    ]
+   },
+   "prev": {
+    "principle": 0.0,
+    "n": 17,
+    "N": 17,
+    "split": false,
+    "allowed": [
+     0.0,
+     0.0
+    ],
+    "avoid": [],
+    "dist": [
+     [
+      0.0,
+      17
+     ]
+    ]
+   },
+   "next": {
+    "principle": 0.0,
+    "n": 17,
+    "N": 17,
+    "split": false,
+    "allowed": [
+     0.0,
+     0.0
+    ],
+    "avoid": [],
+    "dist": [
+     [
+      0.0,
+      17
+     ]
+    ]
+   },
+   "align": {
+    "principle": "CENTER",
+    "n": 16,
+    "N": 17,
+    "split": false,
+    "allowed": [
+     "CENTER"
+    ],
+    "avoid": [
+     "LEFT"
+    ],
+    "dist": [
+     [
+      "CENTER",
+      16
+     ],
+     [
+      "LEFT",
+      1
+     ]
+    ]
+   },
+   "bold_ratio": {
+    "principle": 0.6,
+    "basis": "기관 중앙값",
+    "N": 17,
+    "allowed": [
+     0.0,
+     0.95
+    ],
+    "dist": [
+     [
+      0.0,
+      2
+     ],
+     [
+      1.0,
+      2
+     ],
+     [
+      0.67,
+      1
+     ],
+     [
+      0.875,
+      1
+     ],
+     [
+      0.5,
+      1
+     ],
+     [
+      0.95,
+      1
+     ]
+    ]
+   },
+   "multi_line": {
+    "principle": 0.0,
+    "basis": "기관 중앙값",
+    "N": 17,
+    "allowed": [
+     0.0,
+     0.0
+    ],
+    "dist": [
+     [
+      0.0,
+      17
+     ]
+    ]
+   },
+   "chars": {
+    "principle": 20,
+    "basis": "기관 중앙값",
+    "N": 17,
+    "allowed": [
+     10,
+     24
+    ],
+    "dist": [
+     [
+      24,
+      2
+     ],
+     [
+      19.5,
+      2
+     ],
+     [
+      19,
+      2
+     ],
+     [
+      11,
+      2
+     ],
+     [
+      23,
+      2
+     ],
+     [
+      13,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "T",
+   "role": "표 안 글",
+   "zone": "표",
+   "marker_class": "기타",
+   "family": "gothic",
+   "font": {
+    "principle": "맑은 고딕",
+    "n": 20,
+    "N": 23,
+    "split": false,
+    "allowed": [
+     "맑은 고딕"
+    ],
+    "avoid": [],
+    "dist": [
+     [
+      "맑은 고딕",
+      20
+     ],
+     [
+      "HY헤드라인M",
+      3
+     ]
+    ]
+   },
+   "size": {
+    "principle": 13.0,
+    "n": 9,
+    "N": 23,
+    "split": true,
+    "allowed": [
+     10.0,
+     15.0
+    ],
+    "avoid": [
+     14.0,
+     11.0,
+     9.0,
+     16.0,
+     13.0
+    ],
+    "dist": [
+     [
+      12.0,
+      9
+     ],
+     [
+      10.0,
+      5
+     ],
+     [
+      14.0,
+      2
+     ],
+     [
+      15.0,
+      2
+     ],
+     [
+      11.0,
+      2
+     ],
+     [
+      9.0,
+      1
+     ]
+    ],
+    "para_allowed": [
+     10.0,
+     15.0
+    ],
+    "para_n": 14850
+   },
+   "ratio": {
+    "principle": 100,
+    "n": 23,
+    "N": 23,
+    "split": false,
+    "allowed": [
+     100,
+     100
+    ],
+    "avoid": [],
+    "dist": [
+     [
+      100,
+      23
+     ]
+    ],
+    "para_allowed": [
+     95,
+     100
+    ],
+    "para_n": 14850
+   },
+   "spacing": {
+    "principle": 0,
+    "n": 22,
+    "N": 23,
+    "split": false,
+    "allowed": [
+     0,
+     0
+    ],
+    "avoid": [
+     -3
+    ],
+    "dist": [
+     [
+      0,
+      22
+     ],
+     [
+      -3,
+      1
+     ]
+    ],
+    "para_allowed": [
+     -5,
+     0
+    ],
+    "para_n": 14850,
+    "para_negative_share": 0.2
+   },
+   "ls": {
+    "principle": 140,
+    "basis": "기관 중앙값",
+    "N": 23,
+    "allowed": [
+     120,
+     160
+    ],
+    "dist": [
+     [
+      130,
+      8
+     ],
+     [
+      160,
+      7
+     ],
+     [
+      140,
+      3
+     ],
+     [
+      150,
+      2
+     ],
+     [
+      120,
+      2
+     ],
+     [
+      100,
+      1
+     ]
+    ],
+    "para_allowed": [
+     110,
+     160
+    ],
+    "para_n": 14850
+   },
+   "bold": {
+    "principle": false,
+    "n": 22,
+    "N": 23,
+    "split": false,
+    "allowed": [
+     false
+    ],
+    "avoid": [
+     true
+    ],
+    "dist": [
+     [
+      false,
+      22
+     ],
+     [
+      true,
+      1
+     ]
+    ]
+   },
+   "indent": {
+    "principle": 0.0,
+    "basis": "기관 중앙값",
+    "N": 23,
+    "allowed": [
+     0.0,
+     0.0
+    ],
+    "dist": [
+     [
+      0.0,
+      22
+     ],
+     [
+      -184.0,
+      1
+     ]
+    ],
+    "para_allowed": [
+     -13.3,
+     0.0
+    ],
+    "para_n": 14850
+   },
+   "left": {
+    "principle": 0.0,
+    "n": 22,
+    "N": 23,
+    "split": false,
+    "allowed": [
+     0.0,
+     0.0
+    ],
+    "avoid": [
+     2.5
+    ],
+    "dist": [
+     [
+      0.0,
+      22
+     ],
+     [
+      2.5,
+      1
+     ]
+    ]
+   },
+   "prev": {
+    "principle": 0.0,
+    "n": 22,
+    "N": 23,
+    "split": false,
+    "allowed": [
+     0.0,
+     0.0
+    ],
+    "avoid": [
+     10.0
+    ],
+    "dist": [
+     [
+      0.0,
+      22
+     ],
+     [
+      10.0,
+      1
+     ]
+    ]
+   },
+   "next": {
+    "principle": 0.0,
+    "n": 23,
+    "N": 23,
+    "split": false,
+    "allowed": [
+     0.0,
+     0.0
+    ],
+    "avoid": [],
+    "dist": [
+     [
+      0.0,
+      23
+     ]
+    ]
+   },
+   "align": {
+    "principle": "CENTER",
+    "n": 21,
+    "N": 23,
+    "split": false,
+    "allowed": [
+     "CENTER"
+    ],
+    "avoid": [
+     "RIGHT",
+     "JUSTIFY"
+    ],
+    "dist": [
+     [
+      "CENTER",
+      21
+     ],
+     [
+      "RIGHT",
+      1
+     ],
+     [
+      "JUSTIFY",
+      1
+     ]
+    ]
+   },
+   "bold_ratio": {
+    "principle": 0.3,
+    "basis": "기관 중앙값",
+    "N": 23,
+    "allowed": [
+     0.11,
+     0.43
+    ],
+    "dist": [
+     [
+      0.32,
+      2
+     ],
+     [
+      0.365,
+      2
+     ],
+     [
+      0.43,
+      2
+     ],
+     [
+      0.08,
+      1
+     ],
+     [
+      0.41,
+      1
+     ],
+     [
+      0.475,
+      1
+     ]
+    ]
+   },
+   "multi_line": {
+    "principle": 0.0,
+    "basis": "기관 중앙값",
+    "N": 23,
+    "allowed": [
+     0.0,
+     0.05
+    ],
+    "dist": [
+     [
+      0.0,
+      11
+     ],
+     [
+      0.01,
+      3
+     ],
+     [
+      0.005,
+      2
+     ],
+     [
+      0.84,
+      1
+     ],
+     [
+      0.015,
+      1
+     ],
+     [
+      0.035,
+      1
+     ]
+    ]
+   },
+   "chars": {
+    "principle": 5,
+    "basis": "기관 중앙값",
+    "N": 23,
+    "allowed": [
+     3,
+     12.0
+    ],
+    "dist": [
+     [
+      5,
+      6
+     ],
+     [
+      4.0,
+      3
+     ],
+     [
+      6,
+      2
+     ],
+     [
+      4.5,
+      2
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      9,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "B",
+   "role": "상자 안 글(요약 등)",
+   "zone": "상자",
+   "marker_class": "기타",
+   "family": "gothic",
+   "font": {
+    "principle": "맑은 고딕",
+    "n": 10,
+    "N": 22,
+    "split": true,
+    "allowed": [
+     "HY헤드라인M",
+     "맑은 고딕",
+     "한컴 윤고딕 240"
+    ],
+    "avoid": [
+     "한컴 고딕"
+    ],
+    "dist": [
+     [
+      "HY헤드라인M",
+      10
+     ],
+     [
+      "맑은 고딕",
+      7
+     ],
+     [
+      "한컴 윤고딕 240",
+      3
+     ],
+     [
+      "한컴 고딕",
+      2
+     ]
+    ]
+   },
+   "size": {
+    "principle": 12.0,
+    "n": 10,
+    "N": 22,
+    "split": true,
+    "allowed": [
+     12.0,
+     16.0
+    ],
+    "avoid": [
+     20.0,
+     13.0,
+     11.0,
+     35.0
+    ],
+    "dist": [
+     [
+      15.0,
+      10
+     ],
+     [
+      12.0,
+      4
+     ],
+     [
+      16.0,
+      4
+     ],
+     [
+      20.0,
+      1
+     ],
+     [
+      13.0,
+      1
+     ],
+     [
+      11.0,
+      1
+     ]
+    ],
+    "para_allowed": [
+     11.0,
+     16.0
+    ],
+    "para_n": 935
+   },
+   "ratio": {
+    "principle": 100,
+    "n": 22,
+    "N": 22,
+    "split": false,
+    "allowed": [
+     100,
+     100
+    ],
+    "avoid": [],
+    "dist": [
+     [
+      100,
+      22
+     ]
+    ],
+    "para_allowed": [
+     95,
+     100
+    ],
+    "para_n": 935
+   },
+   "spacing": {
+    "principle": 0,
+    "n": 20,
+    "N": 22,
+    "split": false,
+    "allowed": [
+     0,
+     0
+    ],
+    "avoid": [
+     -6,
+     -4
+    ],
+    "dist": [
+     [
+      0,
+      20
+     ],
+     [
+      -6,
+      1
+     ],
+     [
+      -4,
+      1
+     ]
+    ],
+    "para_allowed": [
+     -7,
+     0
+    ],
+    "para_n": 935,
+    "para_negative_share": 0.3
+   },
+   "ls": {
+    "principle": 160,
+    "basis": "기관 중앙값",
+    "N": 22,
+    "allowed": [
+     130,
+     160
+    ],
+    "dist": [
+     [
+      160,
+      15
+     ],
+     [
+      130,
+      5
+     ],
+     [
+      140,
+      1
+     ],
+     [
+      150,
+      1
+     ]
+    ],
+    "para_allowed": [
+     130,
+     160
+    ],
+    "para_n": 935
+   },
+   "bold": {
+    "principle": false,
+    "n": 19,
+    "N": 22,
+    "split": false,
+    "allowed": [
+     false
+    ],
+    "avoid": [],
+    "dist": [
+     [
+      false,
+      19
+     ],
+     [
+      true,
+      3
+     ]
+    ]
+   },
+   "indent": {
+    "principle": 0.0,
+    "basis": "기관 중앙값",
+    "N": 22,
+    "allowed": [
+     -23.1,
+     0.0
+    ],
+    "dist": [
+     [
+      0.0,
+      12
+     ],
+     [
+      -22.4,
+      4
+     ],
+     [
+      -23.1,
+      4
+     ],
+     [
+      -33.7,
+      1
+     ],
+     [
+      -13.3,
+      1
+     ]
+    ],
+    "para_allowed": [
+     -30.1,
+     0.0
+    ],
+    "para_n": 935
+   },
+   "left": {
+    "principle": 0.0,
+    "n": 20,
+    "N": 22,
+    "split": false,
+    "allowed": [
+     0.0,
+     0.0
+    ],
+    "avoid": [
+     4.0
+    ],
+    "dist": [
+     [
+      0.0,
+      20
+     ],
+     [
+      4.0,
+      2
+     ]
+    ]
+   },
+   "prev": {
+    "principle": 0.0,
+    "n": 20,
+    "N": 22,
+    "split": false,
+    "allowed": [
+     0.0,
+     0.0
+    ],
+    "avoid": [
+     3.0,
+     2.0
+    ],
+    "dist": [
+     [
+      0.0,
+      20
+     ],
+     [
+      3.0,
+      1
+     ],
+     [
+      2.0,
+      1
+     ]
+    ]
+   },
+   "next": {
+    "principle": 0.0,
+    "n": 21,
+    "N": 22,
+    "split": false,
+    "allowed": [
+     0.0,
+     0.0
+    ],
+    "avoid": [
+     2.0
+    ],
+    "dist": [
+     [
+      0.0,
+      21
+     ],
+     [
+      2.0,
+      1
+     ]
+    ]
+   },
+   "align": {
+    "principle": "JUSTIFY",
+    "n": 20,
+    "N": 22,
+    "split": false,
+    "allowed": [
+     "JUSTIFY"
+    ],
+    "avoid": [
+     "CENTER"
+    ],
+    "dist": [
+     [
+      "JUSTIFY",
+      20
+     ],
+     [
+      "CENTER",
+      2
+     ]
+    ]
+   },
+   "bold_ratio": {
+    "principle": 0.1,
+    "basis": "기관 중앙값",
+    "N": 22,
+    "allowed": [
+     0.0,
+     0.64
+    ],
+    "dist": [
+     [
+      0.0,
+      8
+     ],
+     [
+      0.12,
+      1
+     ],
+     [
+      0.66,
+      1
+     ],
+     [
+      0.64,
+      1
+     ],
+     [
+      0.31,
+      1
+     ],
+     [
+      0.2,
+      1
+     ]
+    ]
+   },
+   "multi_line": {
+    "principle": 0.0,
+    "basis": "기관 중앙값",
+    "N": 22,
+    "allowed": [
+     0.0,
+     0.05
+    ],
+    "dist": [
+     [
+      0.0,
+      18
+     ],
+     [
+      0.06,
+      1
+     ],
+     [
+      0.04,
+      1
+     ],
+     [
+      0.05,
+      1
+     ],
+     [
+      0.09,
+      1
+     ]
+    ]
+   },
+   "chars": {
+    "principle": 28,
+    "basis": "기관 중앙값",
+    "N": 22,
+    "allowed": [
+     14,
+     60
+    ],
+    "dist": [
+     [
+      25,
+      3
+     ],
+     [
+      14,
+      1
+     ],
+     [
+      36,
+      1
+     ],
+     [
+      32.0,
+      1
+     ],
+     [
+      81,
+      1
+     ],
+     [
+      42,
+      1
+     ]
+    ]
+   }
+  }
+ ],
+ "blank_line_size_pt": {
+  "principle": 6,
+  "basis": "기관 중앙값",
+  "N": 22,
+  "allowed": [
+   3.0,
+   10.0
+  ],
+  "dist": [
+   [
+    10.0,
+    4
+   ],
+   [
+    5.0,
+    4
+   ],
+   [
+    6.0,
+    3
+   ],
+   [
+    8.0,
+    3
+   ],
+   [
+    4.0,
+    2
+   ],
+   [
+    3.0,
+    2
+   ]
+  ]
+ }
+}

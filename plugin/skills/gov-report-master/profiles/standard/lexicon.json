@@ -1,0 +1,791 @@
+{
+ "schema_version": "2.0",
+ "_generated": "scripts/aggregate.py",
+ "_source": "2026 세부기준 119건·42개 기관 항목 문단(표 제외) 끝맺음",
+ "endings": {
+  "명사형": {
+   "기관_중앙값": 0.893,
+   "기관_범위_10_90": [
+    0.43,
+    0.951
+   ]
+  },
+  "음·함·임": {
+   "기관_중앙값": 0.0,
+   "기관_범위_10_90": [
+    0.0,
+    0.007
+   ]
+  },
+  "서술형": {
+   "기관_중앙값": 0.0,
+   "기관_범위_10_90": [
+    0.0,
+    0.006
+   ]
+  },
+  "마침표": {
+   "기관_중앙값": 0.0,
+   "기관_범위_10_90": [
+    0.0,
+    0.005
+   ]
+  }
+ },
+ "frequent_end_words": [
+  {
+   "word": "추진",
+   "kind": "명사형",
+   "count": 1482,
+   "agencies": 39,
+   "N": 42
+  },
+  {
+   "word": "등",
+   "kind": "명사형",
+   "count": 1392,
+   "agencies": 39,
+   "N": 42
+  },
+  {
+   "word": "월",
+   "kind": "명사형",
+   "count": 1213,
+   "agencies": 29,
+   "N": 42
+  },
+  {
+   "word": "지원",
+   "kind": "명사형",
+   "count": 1088,
+   "agencies": 38,
+   "N": 42
+  },
+  {
+   "word": "강화",
+   "kind": "명사형",
+   "count": 1083,
+   "agencies": 39,
+   "N": 42
+  },
+  {
+   "word": "확대",
+   "kind": "명사형",
+   "count": 843,
+   "agencies": 38,
+   "N": 42
+  },
+  {
+   "word": "마련",
+   "kind": "명사형",
+   "count": 585,
+   "agencies": 38,
+   "N": 42
+  },
+  {
+   "word": "구축",
+   "kind": "명사형",
+   "count": 527,
+   "agencies": 39,
+   "N": 42
+  },
+  {
+   "word": "운영",
+   "kind": "명사형",
+   "count": 427,
+   "agencies": 36,
+   "N": 42
+  },
+  {
+   "word": "필요",
+   "kind": "명사형",
+   "count": 416,
+   "agencies": 33,
+   "N": 42
+  },
+  {
+   "word": "제고",
+   "kind": "명사형",
+   "count": 351,
+   "agencies": 35,
+   "N": 42
+  },
+  {
+   "word": "확보",
+   "kind": "명사형",
+   "count": 292,
+   "agencies": 32,
+   "N": 42
+  },
+  {
+   "word": "제공",
+   "kind": "명사형",
+   "count": 291,
+   "agencies": 37,
+   "N": 42
+  },
+  {
+   "word": "개선",
+   "kind": "명사형",
+   "count": 258,
+   "agencies": 37,
+   "N": 42
+  },
+  {
+   "word": "실시",
+   "kind": "명사형",
+   "count": 257,
+   "agencies": 32,
+   "N": 42
+  },
+  {
+   "word": "조성",
+   "kind": "명사형",
+   "count": 250,
+   "agencies": 31,
+   "N": 42
+  },
+  {
+   "word": "검토",
+   "kind": "명사형",
+   "count": 250,
+   "agencies": 26,
+   "N": 42
+  },
+  {
+   "word": "년",
+   "kind": "명사형",
+   "count": 211,
+   "agencies": 27,
+   "N": 42
+  },
+  {
+   "word": "억원",
+   "kind": "명사형",
+   "count": 185,
+   "agencies": 28,
+   "N": 42
+  },
+  {
+   "word": "중",
+   "kind": "명사형",
+   "count": 182,
+   "agencies": 27,
+   "N": 42
+  },
+  {
+   "word": "확산",
+   "kind": "명사형",
+   "count": 181,
+   "agencies": 26,
+   "N": 42
+  },
+  {
+   "word": "개발",
+   "kind": "명사형",
+   "count": 171,
+   "agencies": 27,
+   "N": 42
+  },
+  {
+   "word": "명",
+   "kind": "명사형",
+   "count": 153,
+   "agencies": 23,
+   "N": 42
+  },
+  {
+   "word": "활용",
+   "kind": "명사형",
+   "count": 152,
+   "agencies": 30,
+   "N": 42
+  },
+  {
+   "word": "가능",
+   "kind": "명사형",
+   "count": 149,
+   "agencies": 22,
+   "N": 42
+  },
+  {
+   "word": "관리",
+   "kind": "명사형",
+   "count": 145,
+   "agencies": 26,
+   "N": 42
+  },
+  {
+   "word": "육성",
+   "kind": "명사형",
+   "count": 145,
+   "agencies": 23,
+   "N": 42
+  },
+  {
+   "word": "활성화",
+   "kind": "명사형",
+   "count": 140,
+   "agencies": 24,
+   "N": 42
+  },
+  {
+   "word": "도입",
+   "kind": "명사형",
+   "count": 139,
+   "agencies": 35,
+   "N": 42
+  },
+  {
+   "word": "수립",
+   "kind": "명사형",
+   "count": 117,
+   "agencies": 24,
+   "N": 42
+  },
+  {
+   "word": "개소",
+   "kind": "명사형",
+   "count": 111,
+   "agencies": 21,
+   "N": 42
+  },
+  {
+   "word": "유도",
+   "kind": "명사형",
+   "count": 111,
+   "agencies": 22,
+   "N": 42
+  },
+  {
+   "word": "예정",
+   "kind": "명사형",
+   "count": 110,
+   "agencies": 22,
+   "N": 42
+  },
+  {
+   "word": "확충",
+   "kind": "명사형",
+   "count": 106,
+   "agencies": 29,
+   "N": 42
+  },
+  {
+   "word": "전환",
+   "kind": "명사형",
+   "count": 104,
+   "agencies": 25,
+   "N": 42
+  },
+  {
+   "word": "발굴",
+   "kind": "명사형",
+   "count": 103,
+   "agencies": 19,
+   "N": 42
+  },
+  {
+   "word": "고도화",
+   "kind": "명사형",
+   "count": 102,
+   "agencies": 28,
+   "N": 42
+  },
+  {
+   "word": "적용",
+   "kind": "명사형",
+   "count": 100,
+   "agencies": 28,
+   "N": 42
+  },
+  {
+   "word": "신설",
+   "kind": "명사형",
+   "count": 99,
+   "agencies": 28,
+   "N": 42
+  },
+  {
+   "word": "증가",
+   "kind": "명사형",
+   "count": 99,
+   "agencies": 26,
+   "N": 42
+  },
+  {
+   "word": "회",
+   "kind": "명사형",
+   "count": 98,
+   "agencies": 17,
+   "N": 42
+  },
+  {
+   "word": "대응",
+   "kind": "명사형",
+   "count": 96,
+   "agencies": 26,
+   "N": 42
+  },
+  {
+   "word": "시행",
+   "kind": "명사형",
+   "count": 96,
+   "agencies": 29,
+   "N": 42
+  },
+  {
+   "word": "개정",
+   "kind": "명사형",
+   "count": 94,
+   "agencies": 27,
+   "N": 42
+  },
+  {
+   "word": "촉진",
+   "kind": "명사형",
+   "count": 92,
+   "agencies": 26,
+   "N": 42
+  },
+  {
+   "word": "반영",
+   "kind": "명사형",
+   "count": 91,
+   "agencies": 22,
+   "N": 42
+  },
+  {
+   "word": "연계",
+   "kind": "명사형",
+   "count": 90,
+   "agencies": 20,
+   "N": 42
+  },
+  {
+   "word": "점검",
+   "kind": "명사형",
+   "count": 79,
+   "agencies": 18,
+   "N": 42
+  },
+  {
+   "word": "정비",
+   "kind": "명사형",
+   "count": 78,
+   "agencies": 22,
+   "N": 42
+  },
+  {
+   "word": "창출",
+   "kind": "명사형",
+   "count": 77,
+   "agencies": 21,
+   "N": 42
+  },
+  {
+   "word": "수행",
+   "kind": "명사형",
+   "count": 76,
+   "agencies": 24,
+   "N": 42
+  },
+  {
+   "word": "확립",
+   "kind": "명사형",
+   "count": 75,
+   "agencies": 27,
+   "N": 42
+  },
+  {
+   "word": "개최",
+   "kind": "명사형",
+   "count": 75,
+   "agencies": 22,
+   "N": 42
+  },
+  {
+   "word": "포함",
+   "kind": "명사형",
+   "count": 75,
+   "agencies": 20,
+   "N": 42
+  },
+  {
+   "word": "완화",
+   "kind": "명사형",
+   "count": 74,
+   "agencies": 22,
+   "N": 42
+  },
+  {
+   "word": "구현",
+   "kind": "명사형",
+   "count": 69,
+   "agencies": 23,
+   "N": 42
+  },
+  {
+   "word": "기여",
+   "kind": "명사형",
+   "count": 68,
+   "agencies": 19,
+   "N": 42
+  },
+  {
+   "word": "부여",
+   "kind": "명사형",
+   "count": 66,
+   "agencies": 22,
+   "N": 42
+  },
+  {
+   "word": "지속",
+   "kind": "명사형",
+   "count": 64,
+   "agencies": 21,
+   "N": 42
+  },
+  {
+   "word": "제시",
+   "kind": "명사형",
+   "count": 64,
+   "agencies": 21,
+   "N": 42
+  },
+  {
+   "word": "한계",
+   "kind": "명사형",
+   "count": 62,
+   "agencies": 18,
+   "N": 42
+  },
+  {
+   "word": "해소",
+   "kind": "명사형",
+   "count": 59,
+   "agencies": 22,
+   "N": 42
+  },
+  {
+   "word": "개",
+   "kind": "명사형",
+   "count": 58,
+   "agencies": 26,
+   "N": 42
+  },
+  {
+   "word": "목표",
+   "kind": "명사형",
+   "count": 58,
+   "agencies": 19,
+   "N": 42
+  },
+  {
+   "word": "병행",
+   "kind": "명사형",
+   "count": 55,
+   "agencies": 17,
+   "N": 42
+  },
+  {
+   "word": "향상",
+   "kind": "명사형",
+   "count": 55,
+   "agencies": 18,
+   "N": 42
+  },
+  {
+   "word": "협업",
+   "kind": "명사형",
+   "count": 55,
+   "agencies": 17,
+   "N": 42
+  },
+  {
+   "word": "구성",
+   "kind": "명사형",
+   "count": 52,
+   "agencies": 19,
+   "N": 42
+  },
+  {
+   "word": "기준",
+   "kind": "명사형",
+   "count": 48,
+   "agencies": 22,
+   "N": 42
+  },
+  {
+   "word": "제외",
+   "kind": "명사형",
+   "count": 47,
+   "agencies": 17,
+   "N": 42
+  },
+  {
+   "word": "설치",
+   "kind": "명사형",
+   "count": 45,
+   "agencies": 17,
+   "N": 42
+  },
+  {
+   "word": "개편",
+   "kind": "명사형",
+   "count": 44,
+   "agencies": 20,
+   "N": 42
+  },
+  {
+   "word": "설정",
+   "kind": "명사형",
+   "count": 41,
+   "agencies": 17,
+   "N": 42
+  },
+  {
+   "word": "단축",
+   "kind": "명사형",
+   "count": 40,
+   "agencies": 18,
+   "N": 42
+  },
+  {
+   "word": "지정",
+   "kind": "명사형",
+   "count": 38,
+   "agencies": 17,
+   "N": 42
+  },
+  {
+   "word": "건",
+   "kind": "명사형",
+   "count": 38,
+   "agencies": 19,
+   "N": 42
+  },
+  {
+   "word": "증대",
+   "kind": "명사형",
+   "count": 37,
+   "agencies": 17,
+   "N": 42
+  }
+ ],
+ "_long_vs_short_note": "판정은 긴 꼴을 쓰는 기관 수로만 한다. 짧은 꼴(함·임·추진 등)은 다른 낱말 안에도 들어 있어 셀 수 없으므로 싣지 않는다.",
+ "long_vs_short": [
+  {
+   "long": "일치하지 않",
+   "short": "불일치",
+   "long_agencies": 0,
+   "N": 42,
+   "verdict": "긴 꼴 피함"
+  },
+  {
+   "long": "필요가 있",
+   "short": "필요",
+   "long_agencies": 5,
+   "N": 42,
+   "verdict": "둘 다 씀"
+  },
+  {
+   "long": "필요함",
+   "short": "필요",
+   "long_agencies": 0,
+   "N": 42,
+   "verdict": "긴 꼴 피함"
+  },
+  {
+   "long": "할 예정",
+   "short": "예정",
+   "long_agencies": 6,
+   "N": 42,
+   "verdict": "둘 다 씀"
+  },
+  {
+   "long": "추진할 계획",
+   "short": "추진 계획",
+   "long_agencies": 1,
+   "N": 42,
+   "verdict": "긴 꼴 피함"
+  },
+  {
+   "long": "하고자 함",
+   "short": "추진",
+   "long_agencies": 2,
+   "N": 42,
+   "verdict": "긴 꼴 피함"
+  },
+  {
+   "long": "하지 못하",
+   "short": "미흡",
+   "long_agencies": 13,
+   "N": 42,
+   "verdict": "둘 다 씀"
+  },
+  {
+   "long": "충분하지 않",
+   "short": "미흡",
+   "long_agencies": 1,
+   "N": 42,
+   "verdict": "긴 꼴 피함"
+  },
+  {
+   "long": "부족한 상황",
+   "short": "부족",
+   "long_agencies": 1,
+   "N": 42,
+   "verdict": "긴 꼴 피함"
+  },
+  {
+   "long": "할 수 없",
+   "short": "불가",
+   "long_agencies": 11,
+   "N": 42,
+   "verdict": "둘 다 씀"
+  },
+  {
+   "long": "어려운 상황",
+   "short": "곤란",
+   "long_agencies": 7,
+   "N": 42,
+   "verdict": "둘 다 씀"
+  },
+  {
+   "long": "우려가 있",
+   "short": "우려",
+   "long_agencies": 8,
+   "N": 42,
+   "verdict": "둘 다 씀"
+  },
+  {
+   "long": "고려할 필요",
+   "short": "고려 필요",
+   "long_agencies": 2,
+   "N": 42,
+   "verdict": "긴 꼴 피함"
+  },
+  {
+   "long": "검토할 필요",
+   "short": "검토 필요",
+   "long_agencies": 0,
+   "N": 42,
+   "verdict": "긴 꼴 피함"
+  },
+  {
+   "long": "확대할 계획",
+   "short": "확대",
+   "long_agencies": 0,
+   "N": 42,
+   "verdict": "긴 꼴 피함"
+  },
+  {
+   "long": "에 대한",
+   "short": "대상",
+   "long_agencies": 38,
+   "N": 42,
+   "verdict": "둘 다 씀"
+  },
+  {
+   "long": "을 통해",
+   "short": "통해",
+   "long_agencies": 37,
+   "N": 42,
+   "verdict": "둘 다 씀"
+  },
+  {
+   "long": "하도록 함",
+   "short": "추진",
+   "long_agencies": 3,
+   "N": 42,
+   "verdict": "긴 꼴 피함"
+  },
+  {
+   "long": "하여야 함",
+   "short": "해야",
+   "long_agencies": 2,
+   "N": 42,
+   "verdict": "긴 꼴 피함"
+  },
+  {
+   "long": "되어야 함",
+   "short": "필요",
+   "long_agencies": 2,
+   "N": 42,
+   "verdict": "긴 꼴 피함"
+  },
+  {
+   "long": "있는 것으로 나타",
+   "short": "나타남",
+   "long_agencies": 0,
+   "N": 42,
+   "verdict": "긴 꼴 피함"
+  },
+  {
+   "long": "것으로 보임",
+   "short": "전망",
+   "long_agencies": 0,
+   "N": 42,
+   "verdict": "긴 꼴 피함"
+  },
+  {
+   "long": "것으로 판단",
+   "short": "판단",
+   "long_agencies": 2,
+   "N": 42,
+   "verdict": "긴 꼴 피함"
+  },
+  {
+   "long": "하였음",
+   "short": "함",
+   "long_agencies": 5,
+   "N": 42,
+   "verdict": "둘 다 씀"
+  },
+  {
+   "long": "하였다",
+   "short": "함",
+   "long_agencies": 5,
+   "N": 42,
+   "verdict": "둘 다 씀"
+  },
+  {
+   "long": "입니다",
+   "short": "임",
+   "long_agencies": 2,
+   "N": 42,
+   "verdict": "긴 꼴 피함"
+  },
+  {
+   "long": "습니다",
+   "short": "음",
+   "long_agencies": 13,
+   "N": 42,
+   "verdict": "둘 다 씀"
+  }
+ ],
+ "notation": {
+  "연도_따옴표(’26)": {
+   "기관": 40,
+   "N": 42
+  },
+  "연도_네자리(2026년)": {
+   "기관": 38,
+   "N": 42
+  },
+  "법령명「」": {
+   "기관": 33,
+   "N": 42
+  },
+  "화살표→": {
+   "기관": 40,
+   "N": 42
+  },
+  "%p": {
+   "기관": 18,
+   "N": 42
+  },
+  "○(라벨) 비율_기관중앙값": 0.484
+ }
+}

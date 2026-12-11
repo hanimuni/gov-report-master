@@ -19,7 +19,8 @@ style_guard.py — 산출 HWPX 의 편집 품질 검사 (T1~T10)
   T9 서식 목록 id 가 연속 오름차순         CRITICAL
   T10 채움 없는 자리의 흰 글자             CRITICAL
 
-기준값은 `profiles/typography.json` (기재부·인사혁신처·농식품부 3건 실측).
+기준값은 `profiles/typography.json` (v2: 2026년 중앙부처 HWPX 64건·23개 기관 실측 표준으로 갱신).
+세부 편집(띠·상자·기호 앞뒤 공백·빈 줄·개체·문체)은 `scripts/check_standard.py` 가 따로 잰다.
 근거와 해설은 `references/10-typography.md`.
 
 왜 마크다운이 아니라 HWPX 를 여는가
@@ -312,7 +313,7 @@ def check(rows, page, typo, id_order=None) -> tuple[list, dict]:
     if bad:
         add("T5", g["T5_font_family"]["severity"],
             "글꼴 계열 위반 %d건 — 예: %s 에 %s" % (len(bad), bad[0][0], bad[0][1]),
-            "본문은 명조(함초롬바탕), 제목·항목은 고딕(HY헤드라인M)",
+            "□ 항목·본문은 명조(함초롬바탕), 장·중제목은 고딕(HY헤드라인M) — references/17-gov-standard.md 2절",
             bad[0][2])
 
     # T6 볼드 비율

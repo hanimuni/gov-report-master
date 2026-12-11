@@ -8,3 +8,7 @@ skills/gov-report-master/out/
 # 부처 보고서 원문 정규화본 — 재배포하지 않는다 (assets/corpus/README.md 참조)
 skills/gov-report-master/assets/corpus/*.md
 !skills/gov-report-master/assets/corpus/README.md
+
+# 부처 보고서 원본(HWPX·PDF) — 재배포하지 않는다 (assets/reference-reports/README.md 참조)
+skills/gov-report-master/assets/reference-reports/*
+!skills/gov-report-master/assets/reference-reports/README.md

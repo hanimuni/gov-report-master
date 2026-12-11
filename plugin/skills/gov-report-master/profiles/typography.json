@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "_source": "기획재정부·인사혁신처·농림축산식품부 업무보고 3건 실측 (references/10-typography.md)",
+  "_source": "v2(2026-12-11): 2026년 중앙부처 HWPX 64건·23개 기관 실측 표준(references/17-gov-standard.md, profiles/standard/)으로 갱신. 이전 값은 기재부·인사혁신처·농식품부 3건 실측(references/10-typography.md)",
   "_measured": true,
   "page": {
     "paper": "A4",
@@ -34,21 +34,21 @@
       "marker": "Ⅰ.",
       "font": "HY헤드라인M",
       "family": "gothic",
-      "pt": 16,
-      "bold": true,
-      "line_spacing": 170,
+      "pt": 17,
+      "bold": false,
+      "line_spacing": 190,
       "space_before_pt": 6,
       "hanging": false
     },
     {
       "id": "L2",
-      "role": "절",
-      "marker": "①",
+      "role": "절(1. 중제목)",
+      "marker": "1.",
       "font": "HY헤드라인M",
       "family": "gothic",
-      "pt": 15,
-      "bold": true,
-      "line_spacing": 170,
+      "pt": 16,
+      "bold": false,
+      "line_spacing": 180,
       "space_before_pt": 4,
       "hanging": false
     },
@@ -56,23 +56,23 @@
       "id": "L3",
       "role": "항목",
       "marker": "□",
-      "font": "HY헤드라인M",
-      "family": "gothic",
+      "font": "함초롬바탕",
+      "family": "myeongjo",
       "pt": 15,
       "bold": true,
-      "line_spacing": 160,
+      "line_spacing": 150,
       "space_before_pt": 3,
       "hanging": true
     },
     {
       "id": "L4",
       "role": "본문",
-      "marker": "○",
+      "marker": "ㅇ",
       "font": "함초롬바탕",
       "family": "myeongjo",
       "pt": 15,
       "bold": "partial",
-      "line_spacing": 160,
+      "line_spacing": 155,
       "space_before_pt": 2,
       "hanging": true
     },
@@ -84,17 +84,17 @@
       "family": "myeongjo",
       "pt": 15,
       "bold": "partial",
-      "line_spacing": 160,
+      "line_spacing": 155,
       "space_before_pt": 0,
       "hanging": true
     },
     {
       "id": "L6",
-      "role": "부연",
+      "role": "부연(잠정 — 실측 근거 1개 기관)",
       "marker": "ㆍ",
       "font": "함초롬바탕",
       "family": "myeongjo",
-      "pt": 13,
+      "pt": 15,
       "bold": false,
       "line_spacing": 150,
       "space_before_pt": 0,
@@ -108,7 +108,7 @@
       "family": "gothic",
       "pt": 12,
       "bold": false,
-      "line_spacing": 130,
+      "line_spacing": 155,
       "space_before_pt": 0,
       "hanging": true
     },
@@ -128,11 +128,11 @@
       "id": "T",
       "role": "표 안",
       "marker": null,
-      "font": "함초롬바탕",
-      "family": "myeongjo",
-      "pt": 12.5,
+      "font": "맑은 고딕",
+      "family": "gothic",
+      "pt": 12,
       "bold": "header_only",
-      "line_spacing": 130,
+      "line_spacing": 140,
       "space_before_pt": 0,
       "hanging": false
     }
@@ -140,11 +140,13 @@
   "char": {
     "letter_spacing_pct": {
       "default": 0,
-      "min_allowed": -5
+      "min_allowed": -10,
+      "_note": "문서 기본 0. 한 문단의 줄 끝을 맞추려 문단별로 0~-10% 줄이는 것은 실측 관행(ㅇ 문단 62%가 음수, 중앙 -2). 쪽수를 줄이려 줄이지는 않는다."
     },
     "width_scale_pct": {
       "default": 100,
-      "min_allowed": 95
+      "min_allowed": 100,
+      "_note": "본문은 장평을 바꾸지 않는다(99%가 100). 표 안·* 근거 줄만 90~100 허용."
     }
   },
   "emphasis": {
@@ -186,7 +188,7 @@
       "severity": "CRITICAL"
     },
     "T3_body_spacing": {
-      "target": 160,
+      "target": 155,
       "tol": 10,
       "severity": "MAJOR",
       "max_off_ratio": 0.25,
@@ -240,9 +242,9 @@
     "--pt",
     "15",
     "--line-spacing",
-    "160",
+    "155",
     "--fonts",
-    "body=함초롬바탕,heading=HY헤드라인M,ref=맑은 고딕,table=함초롬바탕",
+    "body=함초롬바탕,heading=HY헤드라인M,ref=맑은 고딕,table=맑은 고딕",
     "--sizes",
     "dae=15,cham=12",
     "--bullet2",

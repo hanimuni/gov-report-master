@@ -190,8 +190,8 @@ npx -y kordoc@^4 generate 초안.md -o 결과.hwpx --preset 개조식 --profile 
 
 ## 7. 마크다운 → HWPX 서식 표준 (정부 보고서)
 
-> ⚠️ 이 절은 요약이다. **수치의 정본은 `10-typography.md`** (부처 업무보고 3건 실측)이며,
-> 충돌하면 그쪽이 이긴다. 기계가 읽는 값은 `profiles/typography.json`.
+> ⚠️ 이 절은 요약이다. **수치의 정본은 `17-gov-standard.md`**(2026년 중앙부처 HWPX 64건·23개 기관 실측)이며,
+> 충돌하면 그쪽이 이긴다. 기계가 읽는 값은 `profiles/standard/`와 `profiles/typography.json`이다. `10-typography.md`는 이전 판(3건 실측)이다.
 
 - **기본 글자**: 함초롬바탕 15p (표지 제목 HY헤드라인M 32p, 장 16p, 항목 15p, 각주 맑은 고딕 12p)
 - **편집여백**: 위 10mm, 아래 10mm, 좌·우 **20mm** (머리말·꼬리말 10mm)
