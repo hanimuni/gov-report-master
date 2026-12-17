@@ -1,4 +1,4 @@
-# 정부 보고서 마스터 (Gov Report Master) v1.6.0
+# 정부 보고서 마스터 (Gov Report Master) v1.6.1
 
 대한민국 공무원·공공기관 실무자가 장·차관, 실·국장에게 올리는 정부 보고서를 기획부터 본문·검수까지 함께 쓰고, **한글(.hwpx) 파일까지 직접 산출**하는 플러그인입니다. 산출한 한글 파일은 **2026년 중앙부처 보고서 실측 표준**에 맞게 자동 보정합니다. **클로드 코드와 코덱스(Codex CLI) 양쪽에 설치**됩니다.
 
@@ -29,7 +29,7 @@ codex plugin add gov-report-master@gov-report
 해당 단계(서식 해부·근거 수집·검수·산출물 검사)를 본 모델이 직접 수행합니다.
 게이트 스크립트와 HWPX 산출은 양쪽 모두 동일하게 동작합니다.
 
-갱신은 `claude plugin update gov-report-master` · `codex plugin marketplace upgrade` 입니다.
+갱신은 클로드 코드에서 `claude plugin marketplace update gov-report` 뒤 `claude plugin update gov-report-master@gov-report`, 코덱스에서 `codex plugin marketplace upgrade` 입니다.
 실행에는 Node.js와 Python이 필요합니다 — 아래 「요구 사항」을 보세요.
 
 ## 처음 쓰는 분께 — 사용 안내
@@ -182,11 +182,11 @@ gov-report-master/                저장소 루트 = 마켓플레이스 루트
    ├─ .claude-plugin/plugin.json
    ├─ agents/
    │  ├─ form-analyst.md          서식 해부   (Phase 0.5)  Read·Bash·Glob·Grep
-   │  ├─ source-researcher.md     근거 수집   (Phase 2.5)  WebSearch·WebFetch·Read
+   │  ├─ source-researcher.md     근거 수집   (Phase 2.5)  WebSearch·WebFetch·Read·Grep·Glob
    │  ├─ report-auditor.md        검수·평가   (Phase 6)    Read·Grep·Glob ← 쓰기 없음
    │  └─ format-inspector.md      산출물 검사 (Phase 7)    Read·Bash·Glob·Grep
    └─ skills/gov-report-master/
-      ├─ SKILL.md                 오케스트레이터 · CORE RULES 10 · 게이트 7 · 반려 루프
+      ├─ SKILL.md                 오케스트레이터 · CORE RULES 12 · 게이트 7 · 반려 루프
       ├─ references/
       │  ├─ 01~05                 기획·쓰기·편집·전달·10종 유형 상세
       │  ├─ 06-hwpx-output.md     kordoc 실행 계약 + 2025 개정 공문서 서식 규정
@@ -221,7 +221,8 @@ gov-report-master/                저장소 루트 = 마켓플레이스 루트
 ## 요구 사항
 
 - **Node.js** — HWPX 엔진 `kordoc` 를 `npx -y kordoc@^4` 로 온디맨드 실행합니다(설치 불필요, 첫 실행에 네트워크 필요).
-- **Python 3.11+ 와 `lxml`** — 게이트 스크립트용. 그 외 의존성은 없습니다.
+- **Python 3.11+ 와 `lxml`** — 게이트 스크립트용. 보고서 작성·보정·검사에는 그 외 의존성이 없습니다.
+- 표준을 다시 잴 때(`scripts/gov_standard/`)만 `PyYAML`·`PyMuPDF` 가 더 필요합니다.
 
 ## 검사 스크립트만 따로 돌리기
 
@@ -268,7 +269,7 @@ cd plugin/skills/gov-report-master && python -m unittest discover -s evals -p "t
 
 ## 흡수한 자산 · 설치하지 않는 것
 
-- **`Gov report pipeline-v2`** (`~/OneDrive/Desktop/`) — 서식 주도 기획(STEP 0.5)·리서치 오케스트레이션·사고 프레임워크·`StyleProfile` **필드 설계**를 이 플러그인에 흡수했습니다. 원본은 보관하되 **설치·활성화하지 않습니다** — 발동 트리거가 겹쳐(`"정책보고서"`·`"보고서 써줘"`·`"HWPX"`) 지휘가 이중이 되면 뼈대 승인 게이트가 무너집니다. 원본이 의존하던 `hwpx` 스킬은 이 환경에 없어 그대로는 실행되지 않습니다.
+- **`Gov report pipeline-v2`**(이전 작업본) — 서식 주도 기획(STEP 0.5)·리서치 오케스트레이션·사고 프레임워크·`StyleProfile` **필드 설계**를 이 플러그인에 흡수했습니다. 이 작업본은 이 플러그인과 **함께 설치·활성화하지 않습니다** — 발동 트리거가 겹쳐(`"정책보고서"`·`"보고서 써줘"`·`"HWPX"`) 지휘가 이중이 되면 뼈대 승인 게이트가 무너집니다. 작업본은 별도 `hwpx` 스킬에 의존해 그것만으로는 실행되지 않습니다.
 - **`report_blocks.py` 코드는 가져오지 않았습니다** — 미설치 스킬에 의존합니다. 필드명(`swot_slots`·`gantt_rows`·`ref_*`)만 프로파일 스키마에 채택했습니다.
 - **PreToolUse 훅을 두지 않습니다** — 플레이스홀더 잔존은 `draft_guard.py` 의 Q4가 게이트에서 CRITICAL로 잡습니다. 세션 전체의 Write·Edit에 걸리는 훅은 이 워크플로우 밖에서 소음만 됩니다.
 - **외부 참조 2건(MIT)** 은 `assets/external/` 에 라이선스와 함께 복사했고, 나머지는 재구현했습니다(`ATTRIBUTION.md`).
